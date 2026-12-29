@@ -70,10 +70,11 @@ async function stats(id) {
 }
 async function incidents(id) {
   const t = await get(FEED + 'df_sui_1_' + id);
-  let red = false, score = null;
+  let red = false, score = null, half = null;
   for (const r of recs(t)) {
-    if (r.AC === '1st Half' && r.IG !== undefined) score = r.IG + '-' + r.IH;
-    if (/red/i.test(r._raw.match(/IK÷[^¬]*/g)?.join(' ') || '')) red = true;
+    if (r.AC !== undefined) { half = r.AC; if (r.AC === '1st Half' && r.IG !== undefined) score = r.IG + '-' + r.IH; continue; }
+    if (half && half !== '1st Half') continue; // only up to the half-time check
+    if (/red card/i.test(r._raw.match(/IK÷[^¬]*/g)?.join(' ') || '')) red = true;
   }
   return { red, score };
 }
