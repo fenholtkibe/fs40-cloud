@@ -17,6 +17,8 @@ const TG_TOKEN = process.env.TG_TOKEN, TG_CHAT = process.env.TG_CHAT;
 const RUN_LIMIT_MS = (+process.env.RUN_MINUTES || 340) * 60000; // stop and hand over before GitHub's 6h limit
 const LOOP_MS = 15000, PULL_MS = 120000;
 const START = Date.now();
+const codeHash = () => { try { return require('crypto').createHash('md5').update(fs.readFileSync(__filename)).digest('hex'); } catch (e) { return ''; } };
+const CODE0 = codeHash();
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 const eat = ts => new Date(ts).toLocaleTimeString('en-GB', { timeZone: 'Africa/Nairobi', hour: '2-digit', minute: '2-digit' });
@@ -114,11 +116,13 @@ async function fixtures(slug) {
   const a = t.indexOf('`', i), b = t.indexOf('`', a + 1);
   return recs(t.slice(a + 1, b)).filter(o => o.AA);
 }
+// aliases.txt: one per line "List name=Flashscore name" (e.g. Bangkok Glass=Pathum United) for renamed teams
+function aliases() { const m = {}; try { for (const l of fs.readFileSync('aliases.txt', 'utf8').split('\n')) { const i = l.indexOf('='); if (i > 0) m[l.slice(0, i).trim().toLowerCase()] = l.slice(i + 1).trim(); } } catch (e) {} return m; }
 async function loadIncoming() {
   let txt; try { txt = fs.readFileSync('incoming.txt', 'utf8').trim(); } catch (e) { return; }
   if (!txt || txt === S.processedIncoming) return;
   const lines = txt.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'));
-  const cache = {}; const rep = { found: [], notFound: [], range: [], past: [], koDiff: [], equal: [], dup: [] };
+  const cache = {}; const rep = { found: [], notFound: [], mismatch: [], range: [], past: [], koDiff: [], equal: [], dup: [] }; const AL = aliases();
   let added = 0;
   for (const line of lines) {
     const [a, ap, b, bp, slug, ko, date, league] = line.split('|');
@@ -128,8 +132,14 @@ async function loadIncoming() {
     const hiPct = Math.max(pa, pb); if (hiPct < 40 || hiPct > 85) { rep.range.push(`${label} (${hiPct}%)`); continue; }
     try { cache[slug] = cache[slug] || await fixtures(slug); } catch (e) { cache[slug] = []; }
     const day = cache[slug].filter(o => eatDate(o.AD * 1000) === date);
-    const c = day.map(o => { const s1 = sim(a, o.AE) + sim(b, o.AF), s2 = sim(a, o.AF) + sim(b, o.AE); return { o, s: Math.max(s1, s2), aIsHome: s1 >= s2 }; }).sort((x, y) => y.s - x.s)[0];
-    if (!c || c.s < 1) { rep.notFound.push(`${label} (${league})`); continue; }
+    const A = AL[a.trim().toLowerCase()] || a, Bn = AL[b.trim().toLowerCase()] || b;
+    // BOTH team names must match the same Flashscore fixture (home/away order may be swapped)
+    const c = day.map(o => { const h1 = sim(A, o.AE), a1 = sim(Bn, o.AF), h2 = sim(A, o.AF), a2 = sim(Bn, o.AE);
+      const both1 = h1 > 0 && a1 > 0, both2 = h2 > 0 && a2 > 0; const s1 = h1 + a1, s2 = h2 + a2;
+      return { o, both: both1 || both2, s: Math.max(s1, s2), aIsHome: both1 && both2 ? s1 >= s2 : both1 || (!both2 && s1 >= s2) }; })
+      .sort((x, y) => (y.both - x.both) || (y.s - x.s))[0];
+    if (!c || c.s === 0) { rep.notFound.push(`${label} (${league})`); continue; }
+    if (!c.both) { rep.mismatch.push(`${label} ${ko} -> Flashscore has ${c.o.AE} v ${c.o.AF} ${eat(c.o.AD * 1000)}`); continue; }
     const o = c.o, koTs = o.AD * 1000;
     if (Date.now() > koTs + 60 * 60000) { rep.past.push(`${o.AE} v ${o.AF}`); continue; }
     if (M.matches[o.AA]) { rep.dup.push(`${o.AE} v ${o.AF}`); continue; }
@@ -146,9 +156,14 @@ async function loadIncoming() {
   if (added) S.summarySent = false;
   S.processedIncoming = txt;
   const sec = (t, a) => `${t} (${a.length}):\n` + (a.length ? a.join('\n') : '-') + '\n';
-  fs.writeFileSync('report.txt', `LOAD REPORT ${new Date().toISOString()}\nAdded: ${added}\n\n` + sec('Loaded', rep.found) + sec('Not found', rep.notFound) + sec('Outside 40-85%', rep.range) + sec('Equal %', rep.equal) + sec('Finished / >60 min past kickoff', rep.past) + sec('Kickoff time differs (Flashscore used)', rep.koDiff) + sec('Already loaded', rep.dup));
+  fs.writeFileSync('report.txt', `LOAD REPORT ${new Date().toISOString()}\nAdded: ${added}\n\n` + sec('Loaded', rep.found) + sec('Not found', rep.notFound) + sec('Mismatched pairing (not loaded)', rep.mismatch) + sec('Outside 40-85%', rep.range) + sec('Equal %', rep.equal) + sec('Finished / >60 min past kickoff', rep.past) + sec('Kickoff time differs (Flashscore used)', rep.koDiff) + sec('Already loaded', rep.dup));
   save(`load ${added} matches`);
   log('loaded', added);
+  const pending = Object.values(M.matches).filter(m => S.matches[m.id] && S.matches[m.id].status !== 'done').length;
+  let msg = `📥 FS40 cloud: ${added} matches loaded (now monitoring ${pending} unfinished)\n` + rep.found.join('\n');
+  const extra = [['Not found', rep.notFound], ['Mismatched, not loaded', rep.mismatch], ['Outside 40-85%', rep.range], ['Equal %', rep.equal], ['Finished / >60 min past', rep.past], ['Kickoff changed (Flashscore used)', rep.koDiff]].filter(x => x[1].length);
+  for (const [t, a] of extra) msg += `\n\n${t}:\n` + a.join('\n');
+  for (let i = 0; i < msg.length; i += 3900) { try { await tg(msg.slice(i, i + 3900), true); } catch (e) { log('tg load msg failed', e.message); } }
 }
 
 // ---------- decision ----------
@@ -235,7 +250,9 @@ async function dispatchNext() {
   // finish any alert claimed by a run that died before sending
   for (const m of Object.values(M.matches)) if (S.matches[m.id] && S.matches[m.id].alertPending) { log('alert pending from a previous run, not resent to avoid duplicates:', m.home); }
   while (true) {
-    if (Date.now() - lastPull > PULL_MS) { pull(); lastPull = Date.now(); await loadIncoming(); }
+    if (Date.now() - lastPull > PULL_MS) { pull(); lastPull = Date.now();
+      if (codeHash() !== CODE0) { save('code updated'); await dispatchNext(); log('monitor code changed — restarting with new code'); break; }
+      await loadIncoming(); }
     await round();
     const open = Object.values(M.matches).filter(m => S.matches[m.id] && S.matches[m.id].status !== 'done');
     if (!open.length) { log('nothing pending — exit'); break; }
