@@ -1,8 +1,9 @@
 {
  "matches": {
   "dKnGeYqK": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "removed",
+   "why": "wrong pairing removed at load"
   },
   "tvPAtis2": {
    "status": "pending",
@@ -81,8 +82,9 @@
    "result": null
   },
   "K824h7oR": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "removed",
+   "why": "wrong pairing removed at load"
   },
   "61Q3CXNO": {
    "status": "pending",
