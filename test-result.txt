@@ -1,0 +1,6 @@
+2026-12-29T21:19:39.992Z
+OK   status: {"type":"3","stage":"3"}
+OK   stats: {"hs":5,"as":2,"ht":0,"at":0}
+OK   incidents: {"red":true,"score":"0-0"}
+OK   form: {"home":["W","W","L","W","D"],"away":["L","L","L","D","L"]}
+OK   fixtures page: "23 fixtures"
