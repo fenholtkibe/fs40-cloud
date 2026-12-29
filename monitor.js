@@ -230,7 +230,7 @@ async function dispatchNext() {
 
 (async () => {
   if (process.env.MODE === 'test') return testMode();
-  if (process.env.MODE === 'tgtest') { await tg('✅ FS40 cloud test: monitor loaded on GitHub.', false); log('telegram ok'); return; }
+  if (process.env.MODE === 'tgtest') { if (!TG_TOKEN || !TG_CHAT) { console.error('SECRETS MISSING: TG_TOKEN=' + !!TG_TOKEN + ' TG_CHAT=' + !!TG_CHAT); process.exit(2); } await tg('✅ FS40 cloud test: monitor loaded on GitHub.', false); log('telegram ok'); return; }
   await loadIncoming();
   // finish any alert claimed by a run that died before sending
   for (const m of Object.values(M.matches)) if (S.matches[m.id] && S.matches[m.id].alertPending) { log('alert pending from a previous run, not resent to avoid duplicates:', m.home); }
