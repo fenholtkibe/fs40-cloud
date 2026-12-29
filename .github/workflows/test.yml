@@ -1,0 +1,30 @@
+name: FS40 tests
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['test-trigger.txt']
+permissions:
+  contents: write
+concurrency:
+  group: fs40-test
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Flashscore connection test
+        run: node monitor.js
+        env:
+          MODE: test
+      - name: Telegram test (only if secrets are set)
+        if: ${{ hashFiles('tg-test.txt') != '' }}
+        run: node monitor.js
+        env:
+          MODE: tgtest
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}

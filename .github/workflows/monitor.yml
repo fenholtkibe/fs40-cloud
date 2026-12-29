@@ -1,0 +1,30 @@
+name: FS40 cloud monitor
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['incoming.txt']
+  schedule:
+    - cron: '17,47 * * * *'   # backup start every 30 min (odd minutes avoid GitHub's busy :00)
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: fs40-monitor
+  cancel-in-progress: false   # never two monitors at once; the next waits and takes over
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Run half-time monitor
+        run: node monitor.js
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
