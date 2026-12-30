@@ -83,9 +83,12 @@
    "score": "0-0"
   },
   "OEGjn5u0": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798637403966
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798637403966,
+   "why": "Condition 1 failed 5(3) - 2(2)",
+   "decidedAt": 1798638594205,
+   "score": "1-1"
   },
   "dSEbpqAC": {
    "status": "done",
