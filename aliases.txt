@@ -1,3 +1,6 @@
 Bangkok Glass=Pathum United
 Singida Big Stars=Fountain Gate
 PPC FC=Phnom Penh Crown
+NBE=National Bank Egypt
+Al Hazm=Al Hazem
+Al Kholood Club=Al Kholood

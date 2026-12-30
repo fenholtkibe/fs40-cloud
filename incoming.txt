@@ -14,8 +14,8 @@ Pyramids|55|NBE|14|egypt/egypt-cup|18:00|2026-12-31|Egypt Cup
 Al Kholood Club|44|Al Hazm|33|saudi-arabia/saudi-professional-league|18:10|2026-12-31|Saudi Arabia Professional League
 Al Shomooa|42|Assabah SC|28|libya/premier-league|18:30|2026-12-31|Libya Premier League
 Naft Maysan|41|Karbalaa FC|14|iraq/stars-league|19:00|2026-12-31|Iraq Stars League
-Hapoel Migdal HaEmek|42|Hapoel Tirat HaCarmel|17|israel/liga-alef|19:00|2026-12-31|Israel Liga Alef North
-Hapoel Herzliya|47|Kfar Saba 1928|18|israel/liga-alef|19:00|2026-12-31|Israel Liga Alef South
+Hapoel Migdal HaEmek|42|Hapoel Tirat HaCarmel|17|israel/liga-alef-north|19:00|2026-12-31|Israel Liga Alef North
+Hapoel Herzliya|47|Kfar Saba 1928|18|israel/liga-alef-south|19:00|2026-12-31|Israel Liga Alef South
 AS Douanes (MTN)|50|Nouakchott Academie|14|mauritania/super-d1|20:00|2026-12-31|Mauritania Ligue 1
 Mount Pleasant|54|Cavalier FC|21|jamaica/premier-league|23:00|2026-12-31|Jamaica Premier League
 Racing United|40|Molynes United|33|jamaica/premier-league|23:00|2026-12-31|Jamaica Premier League
