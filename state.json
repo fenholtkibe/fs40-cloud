@@ -54,9 +54,12 @@
    "score": "1-0"
   },
   "McCAP9LE": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798635613806
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798635613806,
+   "why": "Condition 1 failed 8(6) - 6(4)",
+   "decidedAt": 1798637151332,
+   "score": "1-1"
   },
   "KxSqkTq2": {
    "status": "pending",
