@@ -179,9 +179,12 @@
    "score": "0-0"
   },
   "OIfbl03d": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798655411655
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798655411655,
+   "why": "Condition 1 failed 3(0) - 2(0)",
+   "decidedAt": 1798656772250,
+   "score": "0-0"
   },
   "lIXJaWEr": {
    "status": "pending",
