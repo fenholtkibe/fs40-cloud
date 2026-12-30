@@ -211,36 +211,48 @@
    "score": "1-2"
   },
   "Ue3kzo5K": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798660814044
+   "status": "done",
+   "result": "missed",
+   "firstPoll": 1798660814044,
+   "why": "missed the half-time window",
+   "decidedAt": 1798663885150
   },
   "A7hzCalf": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798661704721
+   "status": "done",
+   "result": "red",
+   "firstPoll": 1798661704721,
+   "why": "red card",
+   "decidedAt": 1798663890769,
+   "score": "2-0"
   },
   "tYBAev4D": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798661704721
+   "status": "done",
+   "result": "missed",
+   "firstPoll": 1798661704721,
+   "why": "missed the half-time window",
+   "decidedAt": 1798663890988
   },
   "IXerAwJ6": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798661704721
+   "status": "done",
+   "result": "missed",
+   "firstPoll": 1798661704721,
+   "why": "missed the half-time window",
+   "decidedAt": 1798663891179
   },
   "SU9xsr7d": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798663884654
   },
   "U183e524": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798663884654
   },
   "KStVnOlQ": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798663884654
   },
   "xSBBgqXG": {
    "status": "pending",
