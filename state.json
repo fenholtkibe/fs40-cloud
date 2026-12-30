@@ -248,9 +248,12 @@
    "score": "2-0"
   },
   "U183e524": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798663884654
+   "status": "done",
+   "result": "c1_formfail",
+   "firstPoll": 1798663884654,
+   "why": "passed C1, form failed (Humble Lions LLLLL, Treasure Beach LLLLL) 0(0) - 0(0)",
+   "decidedAt": 1798664888132,
+   "score": "1-1"
   },
   "KStVnOlQ": {
    "status": "done",
