@@ -204,11 +204,13 @@
   },
   "K8jyRtS6": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798660814044
   },
   "Ue3kzo5K": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798660814044
   },
   "A7hzCalf": {
    "status": "pending",
@@ -233,9 +235,77 @@
   "KStVnOlQ": {
    "status": "pending",
    "result": null
+  },
+  "xSBBgqXG": {
+   "status": "pending",
+   "result": null
+  },
+  "UiZvWQs3": {
+   "status": "pending",
+   "result": null
+  },
+  "KxMaJRqR": {
+   "status": "pending",
+   "result": null
+  },
+  "h2OpdgzH": {
+   "status": "pending",
+   "result": null
+  },
+  "tlQKQZCD": {
+   "status": "pending",
+   "result": null
+  },
+  "2DBLOdPa": {
+   "status": "pending",
+   "result": null
+  },
+  "Q5VpQJid": {
+   "status": "pending",
+   "result": null
+  },
+  "xtHm5j3c": {
+   "status": "pending",
+   "result": null
+  },
+  "WjjmMx8D": {
+   "status": "pending",
+   "result": null
+  },
+  "fR2oewSH": {
+   "status": "pending",
+   "result": null
+  },
+  "pdJ4XMvA": {
+   "status": "pending",
+   "result": null
+  },
+  "WQKLI31L": {
+   "status": "pending",
+   "result": null
+  },
+  "f9JWn9mT": {
+   "status": "pending",
+   "result": null
+  },
+  "zy7TSh85": {
+   "status": "pending",
+   "result": null
+  },
+  "ve0kn1Pj": {
+   "status": "pending",
+   "result": null
+  },
+  "EReq8rnA": {
+   "status": "pending",
+   "result": null
+  },
+  "61hyA4Hc": {
+   "status": "pending",
+   "result": null
   }
  },
  "summarySent": false,
  "warnDay": "",
- "processedIncoming": "San Juan Jabloteh|48|Caledonia AIA|30|trinidad-and-tobago/tt-premier-league|01:00|2026-12-30|Trinidad and Tobago TT Pro League\nCunupia FC|47|Point Fortin Civic|34|trinidad-and-tobago/tt-premier-league|03:00|2026-12-30|Trinidad and Tobago TT Pro League\nPerth Glory W|44|Brisbane Roar W|24|australia/a-league-women|08:50|2026-12-30|Australia A-League Women\nBrisbane Roar|47|Perth Glory|18|australia/a-league|11:40|2026-12-30|Australia A-League\nBuriram United|42|Bangkok Glass|28|thailand/thai-league-1|14:00|2026-12-30|Thailand Premier League\nPKR Svay Rieng|45|PPC FC|26|cambodia/c-league|14:00|2026-12-30|Cambodia Premier League\nKuching FA|59|Penang FA|17|malaysia/super-league|15:15|2026-12-30|Malaysia Super League\nKahraba Ismailia|47|Sekka Al Hadid|18|egypt/division-2-a|15:30|2026-12-30|Egypt Second Division A\nMaleyeit Kafr El Zayiat|44|Ismaily|24|egypt/division-2-a|15:30|2026-12-30|Egypt Second Division A\nMansoura SC|40|Dakhleya|18|egypt/division-2-a|15:30|2026-12-30|Egypt Second Division A\nTrident|50|Makeni All Stars|23|zambia/super-league|16:00|2026-12-30|Zambia Premier League\nGeita Gold|42|Singida Big Stars|30|tanzania/ligi-kuu-bara|16:00|2026-12-30|Tanzania Ligi Kuu Bara\nDiables Noirs|57|Nouvelle Generation|22|congo/ligue-1|16:00|2026-12-30|Republic of the Congo Ligue 1\nMC Saida|43|ESM Kolea|28|algeria/ligue-2|16:00|2026-12-30|Algeria Ligue 2\nUSM El Harrach|52|WA Mostaganem|23|algeria/ligue-2|16:00|2026-12-30|Algeria Ligue 2\nJSK|55|FC Mk de Kinshasa|26|dr-congo/ligue-1|17:00|2026-12-30|DR Congo Ligue 1\nVictoria Utd Limbe|44|PWD Bamenda|30|cameroon/elite-one|17:30|2026-12-30|Cameroon Elite One\nStade Renard|49|Aigle Royal de Moungo|13|cameroon/elite-one|17:30|2026-12-30|Cameroon Elite One\nAl Zulfi|45|Al Adalah|15|saudi-arabia/division-1|17:40|2026-12-30|Saudi Arabia 1st Division\nAS Otoho|44|CARA Brazzaville|17|congo/ligue-1|18:00|2026-12-30|Republic of the Congo Ligue 1\nAl Shabab Oman|46|Al Seeb SC|31|oman/professional-league|18:15|2026-12-30|Oman Professional League\nFaisaly Amman|42|Al Salt|22|jordan/premier-league|19:00|2026-12-30|Jordan Premier League\nYoung Africans|40|Azam|31|tanzania/ligi-kuu-bara|19:00|2026-12-30|Tanzania Ligi Kuu Bara\nReal de Banjul|58|Falcons|14|gambia/gfa-league|19:00|2026-12-30|Gambia GFA League\nVilla SC|43|Gaddafi FC|20|uganda/premier-league|20:00|2026-12-30|Uganda Premier League\nChemal|47|Armee|23|mauritania/super-d1|20:00|2026-12-30|Mauritania Ligue 1\nMaccabi Netanya|41|Hapoel Haifa|24|israel/ligat-ha-al|20:45|2026-12-30|Israel Premier League\nHapoel Tel Aviv|54|Hapoel Ramat Gan|20|israel/ligat-ha-al|21:00|2026-12-30|Israel Premier League\nCD Bezana|53|Castro FC|16|spain/tercera-rfef-group-3|22:00|2026-12-30|Spain Tercera Division Group 3 - Cantabria\nCR Belouizdad|46|CS Constantine|25|algeria/ligue-1|22:00|2026-12-30|Algeria Ligue 1\nArsenal|59|Fulham|9|england/premier-league|22:30|2026-12-30|England Premier League\nBrentford|45|Coventry City|19|england/premier-league|22:30|2026-12-30|England Premier League\nRangers|66|Dundee|16|scotland/premiership|22:45|2026-12-30|Scotland Premiership\nCeltic|56|Dundee United|14|scotland/premiership|22:45|2026-12-30|Scotland Premiership\nHearts|52|St Johnstone|23|scotland/premiership|22:45|2026-12-30|Scotland Premiership\nMontego Bay Utd|57|Dunbeholden FC|29|jamaica/premier-league|23:00|2026-12-30|Jamaica Premier League\nHumble Lions|49|Treasure Beach|23|jamaica/premier-league|23:00|2026-12-30|Jamaica Premier League\nChelsea|51|Ipswich Town|21|england/premier-league|23:15|2026-12-30|England Premier League"
+ "processedIncoming": "Waterhouse FC|56|Chapelton|17|jamaica/premier-league|02:00|2026-12-31|Jamaica Premier League\nRamtha Club|47|Doqarah|15|jordan/premier-league|15:00|2026-12-31|Jordan Premier League\nGAP Connah's Quay|50|Airbus UK|30|wales/cymru-premier|15:30|2026-12-31|Wales Premier\nDhofar Salalah|50|Sur Club|15|oman/professional-league|15:45|2026-12-31|Oman Professional League\nSimba|65|Polisi Tanzania|11|tanzania/ligi-kuu-bara|16:00|2026-12-31|Tanzania Ligi Kuu Bara\nAPR FC|65|Bugesera FC|13|rwanda/premier-league|16:00|2026-12-31|Rwanda Premier League\nZamalek SC|54|ENPPI Cairo|19|egypt/egypt-cup|16:00|2026-12-31|Egypt Cup\nAl-Karma|62|Gharraf|16|iraq/stars-league|16:30|2026-12-31|Iraq Stars League\nTahaddy Benghazi|49|Khaleej Sirte|20|libya/premier-league|16:30|2026-12-31|Libya Premier League\nAS Maniema Union|42|FC Renaissance du Congo|21|dr-congo/ligue-1|17:00|2026-12-31|DR Congo Ligue 1\nAmmanford|44|Trefelin BGC|24|wales/cymru-south|17:30|2026-12-31|Wales Premier\nWarrenpoint Town|62|Strabane Athletic|14|northern-ireland/nifl-championship|18:00|2026-12-31|Northern Ireland NIFL Championship\nPyramids|55|NBE|14|egypt/egypt-cup|18:00|2026-12-31|Egypt Cup\nAl Kholood Club|44|Al Hazm|33|saudi-arabia/saudi-professional-league|18:10|2026-12-31|Saudi Arabia Professional League\nAl Shomooa|42|Assabah SC|28|libya/premier-league|18:30|2026-12-31|Libya Premier League\nNaft Maysan|41|Karbalaa FC|14|iraq/stars-league|19:00|2026-12-31|Iraq Stars League\nHapoel Migdal HaEmek|42|Hapoel Tirat HaCarmel|17|israel/liga-alef|19:00|2026-12-31|Israel Liga Alef North\nHapoel Herzliya|47|Kfar Saba 1928|18|israel/liga-alef|19:00|2026-12-31|Israel Liga Alef South\nAS Douanes (MTN)|50|Nouakchott Academie|14|mauritania/super-d1|20:00|2026-12-31|Mauritania Ligue 1\nMount Pleasant|54|Cavalier FC|21|jamaica/premier-league|23:00|2026-12-31|Jamaica Premier League\nRacing United|40|Molynes United|33|jamaica/premier-league|23:00|2026-12-31|Jamaica Premier League\nTru-Juice|41|Tivoli Gardens|38|jamaica/premier-league|23:00|2026-12-31|Jamaica Premier League"
 }
