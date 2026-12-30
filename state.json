@@ -188,11 +188,16 @@
   },
   "lIXJaWEr": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798659014176
   },
   "hUjYRdBM": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798659014176,
+   "why": "Condition 1 failed 4(2) - 4(3)",
+   "decidedAt": 1798659855518,
+   "score": "0-0"
   },
   "K8jyRtS6": {
    "status": "pending",
