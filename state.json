@@ -187,9 +187,12 @@
    "score": "0-0"
   },
   "lIXJaWEr": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798659014176
+   "status": "done",
+   "result": "nostats",
+   "firstPoll": 1798659014176,
+   "why": "HT stats not readable",
+   "decidedAt": 1798660015781,
+   "score": "0-1"
   },
   "hUjYRdBM": {
    "status": "done",
