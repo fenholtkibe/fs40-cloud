@@ -75,9 +75,12 @@
    "firstPoll": 1798637403966
   },
   "tG45UHDl": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798637403966
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798637403966,
+   "why": "Condition 1 failed 10(4) - 8(0)",
+   "decidedAt": 1798638494499,
+   "score": "0-0"
   },
   "OEGjn5u0": {
    "status": "pending",
