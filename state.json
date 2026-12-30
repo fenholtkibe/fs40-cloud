@@ -6,8 +6,12 @@
    "why": "wrong pairing removed at load"
   },
   "tvPAtis2": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798611601987,
+   "why": "Condition 1 failed 10(2) - 6(0)",
+   "decidedAt": 1798612805524,
+   "score": "0-0"
   },
   "OtwqCFFt": {
    "status": "pending",
