@@ -142,9 +142,12 @@
    "score": "0-0"
   },
   "lt8DSer1": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798648204085
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798648204085,
+   "why": "Condition 1 failed 2(1) - 4(1)",
+   "decidedAt": 1798649558194,
+   "score": "2-1"
   },
   "jeTIFqmg": {
    "status": "pending",
