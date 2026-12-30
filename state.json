@@ -30,9 +30,12 @@
    "score": "0-0"
   },
   "lCxIvrvI": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798630214560
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798630214560,
+   "why": "Condition 1 failed 6(5) - 2(0)",
+   "decidedAt": 1798631394372,
+   "score": "0-0"
   },
   "4zmiYes9": {
    "status": "pending",
