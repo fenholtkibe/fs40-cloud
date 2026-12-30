@@ -150,9 +150,12 @@
    "score": "2-1"
   },
   "jeTIFqmg": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798648204085
+   "status": "done",
+   "result": "nostats",
+   "firstPoll": 1798648204085,
+   "why": "HT stats not readable",
+   "decidedAt": 1798650286703,
+   "score": "0-0"
   },
   "K824h7oR": {
    "status": "done",
