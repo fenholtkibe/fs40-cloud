@@ -1,40 +1,38 @@
-LOAD REPORT 2026-12-30T20:09:04.459Z
-Added: 17
+LOAD REPORT 2026-12-30T20:51:22.413Z
+Added: 4
 
-Loaded (17):
-03:00 Waterhouse v Chapelton
-15:00 Doqarah v Al Ramtha
-15:30 Airbus v Connahs Q.
-15:45 Sur Club v Dhofar
-16:15 Polisi Tanzania v Simba
-16:00 Bugesera v APR
-16:00 Zamalek v Enppi
-16:30 Al Gharraf v Al Karma
-16:30 Khaleej Sirte v Al Tahaddi
-16:00 Maniema v FC Renaissance
-18:00 Strabane Athletic v Warrenpoint
-18:30 Al Shomooa v Assabah
-19:00 Naft Missan v Karbala
-20:00 Nouakchott Academy v Douane
-23:00 Cavalier v Mount Pleasant
-23:00 Racing United v Molynes
-23:00 Tivoli v Tru-Juice
-Not found (3):
+Loaded (4):
+16:00 Pyramids v National Bank Egypt
+18:10 Al Kholood v Al Hazem
+19:00 Hapoel Tirat Karmel v H. Migdal HaEmek
+19:00 Hapoel Herzliya v Kfar Saba 1928
+Not found (1):
 Ammanford v Trefelin BGC (Wales Premier)
-Hapoel Migdal HaEmek v Hapoel Tirat HaCarmel (Israel Liga Alef North)
-Hapoel Herzliya v Kfar Saba 1928 (Israel Liga Alef South)
-Mismatched pairing (not loaded) (2):
-Pyramids v NBE 18:00 -> Flashscore has Pyramids v National Bank Egypt 16:00
-Al Kholood Club v Al Hazm 18:10 -> Flashscore has Al Kholood v Al Hazem 18:10
+Mismatched pairing (not loaded) (0):
+-
 Outside 40-85% (0):
 -
 Equal % (0):
 -
 Finished / >60 min past kickoff (0):
 -
-Kickoff time differs (Flashscore used) (3):
-Waterhouse v Chapelton: list 02:00, Flashscore 03:00
-Polisi Tanzania v Simba: list 16:00, Flashscore 16:15
-Maniema v FC Renaissance: list 17:00, Flashscore 16:00
-Already loaded (0):
--
+Kickoff time differs (Flashscore used) (1):
+Pyramids v National Bank Egypt: list 18:00, Flashscore 16:00
+Already loaded (17):
+Waterhouse v Chapelton
+Doqarah v Al Ramtha
+Airbus v Connahs Q.
+Sur Club v Dhofar
+Polisi Tanzania v Simba
+Bugesera v APR
+Zamalek v Enppi
+Al Gharraf v Al Karma
+Khaleej Sirte v Al Tahaddi
+Maniema v FC Renaissance
+Strabane Athletic v Warrenpoint
+Al Shomooa v Assabah
+Naft Missan v Karbala
+Nouakchott Academy v Douane
+Cavalier v Mount Pleasant
+Racing United v Molynes
+Tivoli v Tru-Juice
