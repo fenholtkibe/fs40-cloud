@@ -134,16 +134,22 @@
    "score": "0-0"
   },
   "xbng8Nkd": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798648204085,
+   "why": "Condition 1 failed 5(2) - 2(1)",
+   "decidedAt": 1798649382675,
+   "score": "0-0"
   },
   "lt8DSer1": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798648204085
   },
   "jeTIFqmg": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798648204085
   },
   "K824h7oR": {
    "status": "done",
