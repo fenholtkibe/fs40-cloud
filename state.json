@@ -296,9 +296,12 @@
    "score": "0-0"
   },
   "tlQKQZCD": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798724710456
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798724710456,
+   "why": "Condition 1 failed 6(1) - 3(2)",
+   "decidedAt": 1798725821379,
+   "score": "0-1"
   },
   "2DBLOdPa": {
    "status": "done",
@@ -318,11 +321,13 @@
   },
   "xtHm5j3c": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798725611602
   },
   "WjjmMx8D": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798725611602
   },
   "fR2oewSH": {
    "status": "pending",
