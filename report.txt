@@ -1,19 +1,12 @@
-LOAD REPORT 2026-12-31T23:07:10.758Z
-Added: 8
+LOAD REPORT 2026-12-31T23:13:14.864Z
+Added: 1
 
-Loaded (8):
-11:30 Mohammedan v Brothers U.
-13:30 Nof Hagalil v Ironi Nesher
-14:00 Hapoel Karmiel v Araba
-15:00 Horriya v Al Jaish
-15:00 Al Nawaeir v Qamishli
-16:00 M. Nazareth v Maccabi Jaffa
-16:00 Halaba Ketema v Hawassa
-17:30 Penybont v Cambrian United
+Loaded (1):
+16:00 Bnei Yehuda v H. Akko
 Not found (0):
 -
-Mismatched pairing (not loaded) (1):
-Bnei Yehuda v Hapoel Acre 16:00 -> Flashscore has Bnei Yehuda v H. Akko 16:00
+Mismatched pairing (not loaded) (0):
+-
 Outside 40-85% (0):
 -
 Equal % (0):

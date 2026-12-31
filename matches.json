@@ -1899,6 +1899,25 @@
    "ko": "17:30",
    "date": "2027-01-01",
    "koTs": 1798813800000
+  },
+  "0MluSbBa": {
+   "id": "0MluSbBa",
+   "href": "/match/football/yehuda-lYq1YfjK/hapoel-akko-fucQuOnS/",
+   "home": "Bnei Yehuda",
+   "away": "H. Akko",
+   "homeId": "lYq1YfjK",
+   "awayId": "fucQuOnS",
+   "homeSlug": "yehuda",
+   "awaySlug": "hapoel-akko",
+   "hi": "home",
+   "hiTeam": "Bnei Yehuda",
+   "hiPct": 64,
+   "lo": "H. Akko",
+   "loPct": 10,
+   "league": "Israel Liga Leumit",
+   "ko": "16:00",
+   "date": "2027-01-01",
+   "koTs": 1798808400000
   }
  }
 }
