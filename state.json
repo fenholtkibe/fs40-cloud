@@ -297,7 +297,8 @@
   },
   "tlQKQZCD": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798724710456
   },
   "2DBLOdPa": {
    "status": "pending",
@@ -351,9 +352,12 @@
    "result": null
   },
   "GCwaZNU9": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798723808160
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798723808160,
+   "why": "Condition 1 failed 6(2) - 9(5)",
+   "decidedAt": 1798724813013,
+   "score": "0-0"
   },
   "h0mbtbbC": {
    "status": "pending",
