@@ -333,9 +333,11 @@
    "firstPoll": 1798725611602
   },
   "fR2oewSH": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798723808160
+   "status": "done",
+   "result": "missed",
+   "firstPoll": 1798723808160,
+   "why": "missed the half-time window",
+   "decidedAt": 1798730835032
   },
   "pdJ4XMvA": {
    "status": "pending",
