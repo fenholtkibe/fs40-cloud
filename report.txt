@@ -1,38 +1,69 @@
-LOAD REPORT 2026-12-30T20:51:22.413Z
-Added: 4
+LOAD REPORT 2026-12-31T23:03:05.140Z
+Added: 39
 
-Loaded (4):
-16:00 Pyramids v National Bank Egypt
-18:10 Al Kholood v Al Hazem
-19:00 Hapoel Tirat Karmel v H. Migdal HaEmek
-19:00 Hapoel Herzliya v Kfar Saba 1928
-Not found (1):
-Ammanford v Trefelin BGC (Wales Premier)
-Mismatched pairing (not loaded) (0):
--
+Loaded (39):
+07:00 Auckland FC v Adelaide United
+09:00 Newcastle W v Wellington Phoenix W
+10:00 North District v Eastern AA
+11:30 Bangladesh Police v Bashundara Kings
+11:30 Fakirerpool YMC v Chattogram
+11:30 Arambagh v PWD Sports Club
+12:00 Sagaing Utd v Yangon Utd
+13:00 Hapoel Azor v Nordia Jerusalem
+13:25 MS Tira v M. Kiryat Ata-Bialik
+14:00 Tzeirey Tamra v Maccabi Neve Shaanan Eldad
+15:00 Homs Al Fidaa v Al Karamah
+15:30 Millwall v Wolves
+16:00 Al Akhdar v Al Taawun
+16:15 Muaither SC v Al Mesaimeer
+16:30 H&W Welders v Glenavon
+17:00 Neom SC v Al Ahli SC
+17:30 Flint v Llandudno
+18:00 Swansea v Charlton
+18:00 Southampton v Cardiff
+18:00 Norwich v Lincoln
+18:00 Middlesbrough v Preston
+18:00 Bristol City v West Ham
+18:00 Birmingham v Portsmouth
+18:00 Blackpool v Doncaster
+18:00 Barnsley v Notts County
+18:00 Wigan v Bradford City
+18:00 Bromley v Stevenage
+18:00 Walsall v Cheltenham
+18:00 Rochdale v Chesterfield
+18:00 Colchester v Rotherham
+18:00 Newington v Armagh
+18:00 Al Ahly v Petrojet
+19:00 Al Kharitiyath v Al Waab
+19:00 Newry City v Rathfriland
+19:00 Al Nasr v Darnes
+19:00 Pompiers v Kaedi
+19:30 Al Nassr v Al Hilal
+20:30 Burnley v Sheffield Utd
+23:00 Leeds v Everton
+Not found (7):
+Mount Pleasant v Cavalier FC (Jamaica Premier League)
+Racing United v Molynes United (Jamaica Premier League)
+Tru-Juice v Tivoli Gardens (Jamaica Premier League)
+Ahi Nazareth v Maccabi Kabilio Jaffa (Israel Liga Leumit)
+Bnei Yehuda v Hapoel Acre (Israel Liga Leumit)
+Arta v ASAS Djibouti Télécom (Djibouti Division 1)
+Arta/Solar7 v AS Tadjourah (Djibouti Division 1)
+Mismatched pairing (not loaded) (7):
+MSC Limited Dhaka v Brothers Union 11:30 -> Flashscore has Mohammedan v Brothers U. 11:30
+FC Nazareth Ilit v Ironi Nesher 13:30 -> Flashscore has Nof Hagalil v Ironi Nesher 13:30
+FC Karmiel Safed v Hapoel Ironi Arraba 14:00 -> Flashscore has Nof Hagalil v Ironi Nesher 13:30
+Hurriya Aleppo v Jaish Damascus 15:00 -> Flashscore has Horriya v Al Jaish 15:00
+Nawa'ir Hama v Jihad (SYR) 15:00 -> Flashscore has Al Nawaeir v Qamishli 15:00
+Halaba Ketema v Awassa Kenema 16:00 -> Flashscore has Halaba Ketema v Hawassa 16:00
+Pen-y-Bont FC v Cambrian & Clydach 17:30 -> Flashscore has Penybont v Cambrian United 17:30
 Outside 40-85% (0):
 -
 Equal % (0):
 -
 Finished / >60 min past kickoff (0):
 -
-Kickoff time differs (Flashscore used) (1):
-Pyramids v National Bank Egypt: list 18:00, Flashscore 16:00
-Already loaded (17):
-Waterhouse v Chapelton
-Doqarah v Al Ramtha
-Airbus v Connahs Q.
-Sur Club v Dhofar
-Polisi Tanzania v Simba
-Bugesera v APR
-Zamalek v Enppi
-Al Gharraf v Al Karma
-Khaleej Sirte v Al Tahaddi
-Maniema v FC Renaissance
-Strabane Athletic v Warrenpoint
-Al Shomooa v Assabah
-Naft Missan v Karbala
-Nouakchott Academy v Douane
-Cavalier v Mount Pleasant
-Racing United v Molynes
-Tivoli v Tru-Juice
+Kickoff time differs (Flashscore used) (0):
+-
+Already loaded (0):
+-
