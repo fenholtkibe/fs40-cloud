@@ -400,9 +400,12 @@
    "score": "1-0"
   },
   "Aabnz2ml": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798734606596
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798734606596,
+   "why": "Condition 1 failed 8(4) - 1(0)",
+   "decidedAt": 1798735852396,
+   "score": "1-0"
   }
  },
  "summarySent": false,
