@@ -373,15 +373,24 @@
   },
   "ve0kn1Pj": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798749003640
   },
   "EReq8rnA": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798749003640,
+   "why": "Condition 1 failed 6(4) - 2(1)",
+   "decidedAt": 1798750170420,
+   "score": "1-0"
   },
   "61hyA4Hc": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798749003640,
+   "why": "Condition 1 failed 7(3) - 7(3)",
+   "decidedAt": 1798750175850,
+   "score": "1-1"
   },
   "GCwaZNU9": {
    "status": "done",
