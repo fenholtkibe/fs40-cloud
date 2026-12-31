@@ -328,9 +328,11 @@
    "score": "0-1"
   },
   "WjjmMx8D": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798725611602
+   "status": "done",
+   "result": "missed",
+   "firstPoll": 1798725611602,
+   "why": "missed the half-time window",
+   "decidedAt": 1798731376847
   },
   "fR2oewSH": {
    "status": "done",
@@ -341,7 +343,8 @@
   },
   "pdJ4XMvA": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798731004949
   },
   "WQKLI31L": {
    "status": "pending",
