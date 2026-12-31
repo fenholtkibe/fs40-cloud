@@ -348,7 +348,8 @@
   },
   "WQKLI31L": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798732812103
   },
   "f9JWn9mT": {
    "status": "pending",
@@ -379,8 +380,12 @@
    "score": "0-0"
   },
   "h0mbtbbC": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798731608571,
+   "why": "Condition 1 failed 6(3) - 6(3)",
+   "decidedAt": 1798732865637,
+   "score": "0-1"
   },
   "2ettuMWF": {
    "status": "pending",
