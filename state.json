@@ -301,9 +301,12 @@
    "firstPoll": 1798724710456
   },
   "2DBLOdPa": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798723808160
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798723808160,
+   "why": "Condition 1 failed 1(1) - 8(3)",
+   "decidedAt": 1798724966507,
+   "score": "0-2"
   },
   "Q5VpQJid": {
    "status": "done",
