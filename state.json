@@ -342,9 +342,11 @@
    "decidedAt": 1798730835032
   },
   "pdJ4XMvA": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798731004949
+   "status": "done",
+   "result": "missed",
+   "firstPoll": 1798731004949,
+   "why": "missed the half-time window",
+   "decidedAt": 1798736677118
   },
   "WQKLI31L": {
    "status": "pending",
