@@ -349,9 +349,11 @@
    "decidedAt": 1798736677118
   },
   "WQKLI31L": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798732812103
+   "status": "done",
+   "result": "missed",
+   "firstPoll": 1798732812103,
+   "why": "missed the half-time window",
+   "decidedAt": 1798738874215
   },
   "f9JWn9mT": {
    "status": "done",
@@ -363,7 +365,8 @@
   },
   "zy7TSh85": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798738206750
   },
   "ve0kn1Pj": {
    "status": "pending",
