@@ -1,22 +1,53 @@
-Waterhouse FC|56|Chapelton|17|jamaica/premier-league|02:00|2026-12-31|Jamaica Premier League
-Ramtha Club|47|Doqarah|15|jordan/premier-league|15:00|2026-12-31|Jordan Premier League
-GAP Connah's Quay|50|Airbus UK|30|wales/cymru-premier|15:30|2026-12-31|Wales Premier
-Dhofar Salalah|50|Sur Club|15|oman/professional-league|15:45|2026-12-31|Oman Professional League
-Simba|65|Polisi Tanzania|11|tanzania/ligi-kuu-bara|16:00|2026-12-31|Tanzania Ligi Kuu Bara
-APR FC|65|Bugesera FC|13|rwanda/premier-league|16:00|2026-12-31|Rwanda Premier League
-Zamalek SC|54|ENPPI Cairo|19|egypt/egypt-cup|16:00|2026-12-31|Egypt Cup
-Al-Karma|62|Gharraf|16|iraq/stars-league|16:30|2026-12-31|Iraq Stars League
-Tahaddy Benghazi|49|Khaleej Sirte|20|libya/premier-league|16:30|2026-12-31|Libya Premier League
-AS Maniema Union|42|FC Renaissance du Congo|21|dr-congo/ligue-1|17:00|2026-12-31|DR Congo Ligue 1
-Ammanford|44|Trefelin BGC|24|wales/cymru-south|17:30|2026-12-31|Wales Premier
-Warrenpoint Town|62|Strabane Athletic|14|northern-ireland/nifl-championship|18:00|2026-12-31|Northern Ireland NIFL Championship
-Pyramids|55|NBE|14|egypt/egypt-cup|18:00|2026-12-31|Egypt Cup
-Al Kholood Club|44|Al Hazm|33|saudi-arabia/saudi-professional-league|18:10|2026-12-31|Saudi Arabia Professional League
-Al Shomooa|42|Assabah SC|28|libya/premier-league|18:30|2026-12-31|Libya Premier League
-Naft Maysan|41|Karbalaa FC|14|iraq/stars-league|19:00|2026-12-31|Iraq Stars League
-Hapoel Migdal HaEmek|42|Hapoel Tirat HaCarmel|17|israel/liga-alef-north|19:00|2026-12-31|Israel Liga Alef North
-Hapoel Herzliya|47|Kfar Saba 1928|18|israel/liga-alef-south|19:00|2026-12-31|Israel Liga Alef South
-AS Douanes (MTN)|50|Nouakchott Academie|14|mauritania/super-d1|20:00|2026-12-31|Mauritania Ligue 1
 Mount Pleasant|54|Cavalier FC|21|jamaica/premier-league|23:00|2026-12-31|Jamaica Premier League
 Racing United|40|Molynes United|33|jamaica/premier-league|23:00|2026-12-31|Jamaica Premier League
 Tru-Juice|41|Tivoli Gardens|38|jamaica/premier-league|23:00|2026-12-31|Jamaica Premier League
+Auckland|48|Adelaide United|12|australia/a-league|07:00|2027-01-01|Australia A-League
+Wellington Phoenix W|57|Newcastle Jets W|30|australia/a-league-women|09:00|2027-01-01|Australia A-League Women
+North District|40|Eastern AA|33|hong-kong/premier-league|10:00|2027-01-01|Hong Kong Premier League
+Bashundhara Kings|50|Bangladesh Police|20|bangladesh/premier-league|11:30|2027-01-01|Bangladesh Premier League
+Fakirerpool|41|Chattogram|40|bangladesh/premier-league|11:30|2027-01-01|Bangladesh Premier League
+Arambagh KS|42|PWD Sports Club|22|bangladesh/premier-league|11:30|2027-01-01|Bangladesh Premier League
+MSC Limited Dhaka|55|Brothers Union|19|bangladesh/premier-league|11:30|2027-01-01|Bangladesh Premier League
+Yangon United|64|Sagaing United|15|myanmar/national-league|12:00|2027-01-01|Myanmar National League
+Hapoel Azor|52|Nordia Jerusalem|21|israel/liga-alef-south|13:00|2027-01-01|Israel Liga Alef South
+FC Tira|58|M. Kiryat Ata-Bialik|16|israel/liga-alef-north|13:25|2027-01-01|Israel Liga Alef North
+FC Nazareth Ilit|41|Ironi Nesher|25|israel/liga-alef-north|13:30|2027-01-01|Israel Liga Alef North
+FC Karmiel Safed|62|Hapoel Ironi Arraba|14|israel/liga-alef-north|14:00|2027-01-01|Israel Liga Alef North
+Maccabi Neve Sha'anan|45|Tzeirey Tamra|27|israel/liga-alef-north|14:00|2027-01-01|Israel Liga Alef North
+Hurriya Aleppo|44|Jaish Damascus|30|syria/premier-league|15:00|2027-01-01|Syria Premier League
+Karamah|40|Wathba Homs|18|syria/premier-league|15:00|2027-01-01|Syria Premier League
+Nawa'ir Hama|49|Jihad (SYR)|20|syria/premier-league|15:00|2027-01-01|Syria Premier League
+Wolverhampton|42|Millwall|20|england/championship|15:30|2027-01-01|England Championship
+Ahi Nazareth|49|Maccabi Kabilio Jaffa|31|israel/liga-leumit|16:00|2027-01-01|Israel Liga Leumit
+Bnei Yehuda|64|Hapoel Acre|10|israel/liga-leumit|16:00|2027-01-01|Israel Liga Leumit
+Halaba Ketema|40|Awassa Kenema|23|ethiopia/premier-league|16:00|2027-01-01|Ethiopia Premier League
+Al Akhdar SC|44|Al Taawun (LIB)|14|libya/premier-league|16:00|2027-01-01|Libya Premier League
+Muaither SC|43|Mesaimeer SC|33|qatar/emir-cup|16:15|2027-01-01|Qatar Emir Cup
+Glenavon|64|H&W Welders|17|northern-ireland/nifl-championship|16:30|2027-01-01|Northern Ireland NIFL Championship
+Al Ahli|52|Neom SC|23|saudi-arabia/saudi-professional-league|17:00|2027-01-01|Saudi Arabia Professional League
+Arta|49|ASAS Djibouti Télécom|28|djibouti/division-1|17:00|2027-01-01|Djibouti Division 1
+Pen-y-Bont FC|57|Cambrian & Clydach|25|wales/cymru-premier|17:30|2027-01-01|Wales Premier
+Flint Town Utd|44|Llandudno|22|wales/cymru-premier|17:30|2027-01-01|Wales Premier
+Swansea City|48|Charlton Athletic|15|england/championship|18:00|2027-01-01|England Championship
+Southampton|41|Cardiff City|31|england/championship|18:00|2027-01-01|England Championship
+Norwich City|46|Lincoln City|15|england/championship|18:00|2027-01-01|England Championship
+Middlesbrough|60|Preston North End|15|england/championship|18:00|2027-01-01|England Championship
+West Ham|57|Bristol City|15|england/championship|18:00|2027-01-01|England Championship
+Birmingham City|47|Portsmouth|23|england/championship|18:00|2027-01-01|England Championship
+Doncaster Rovers|43|Blackpool|28|england/league-one|18:00|2027-01-01|England League One
+Notts County|46|Barnsley|14|england/league-one|18:00|2027-01-01|England League One
+Bradford City|42|Wigan Athletic|25|england/league-one|18:00|2027-01-01|England League One
+Stevenage|40|Bromley FC|29|england/league-one|18:00|2027-01-01|England League One
+Walsall FC|47|Cheltenham|26|england/league-two|18:00|2027-01-01|England League Two
+Chesterfield|46|Rochdale|31|england/league-two|18:00|2027-01-01|England League Two
+Colchester Utd|49|Rotherham|15|england/league-two|18:00|2027-01-01|England League Two
+Newington YC|60|Armagh City|16|northern-ireland/nifl-championship|18:00|2027-01-01|Northern Ireland NIFL Championship
+Ahly Cairo|57|Petrojet Suez|13|egypt/egypt-cup|18:00|2027-01-01|Egypt Cup
+Kharaitiyat|47|Al Waab SC|19|qatar/emir-cup|19:00|2027-01-01|Qatar Emir Cup
+Newry City|64|Rathfriland Rangers|14|northern-ireland/nifl-championship|19:00|2027-01-01|Northern Ireland NIFL Championship
+Arta/Solar7|46|AS Tadjourah|25|djibouti/division-1|19:00|2027-01-01|Djibouti Division 1
+Nasr Benghazi|40|Darnes SC|24|libya/premier-league|19:00|2027-01-01|Libya Premier League
+Pompiers|57|Kaedi|7|mauritania/super-d1|19:00|2027-01-01|Mauritania Ligue 1
+Al Hilal|44|Al Nassr|24|saudi-arabia/saudi-professional-league|19:30|2027-01-01|Saudi Arabia Professional League
+Sheffield United|40|Burnley|23|england/championship|20:30|2027-01-01|England Championship
+Leeds United|57|Everton|14|england/premier-league|23:00|2027-01-01|England Premier League
