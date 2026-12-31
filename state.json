@@ -280,12 +280,17 @@
    "score": "0-0"
   },
   "KxMaJRqR": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798722013623,
+   "why": "Condition 1 failed 3(2) - 9(7)",
+   "decidedAt": 1798723257496,
+   "score": "0-1"
   },
   "h2OpdgzH": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798722912959
   },
   "tlQKQZCD": {
    "status": "pending",
