@@ -320,9 +320,12 @@
    "score": "0-0"
   },
   "xtHm5j3c": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798725611602
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798725611602,
+   "why": "Condition 1 failed 5(1) - 6(4)",
+   "decidedAt": 1798726843456,
+   "score": "0-1"
   },
   "WjjmMx8D": {
    "status": "pending",
