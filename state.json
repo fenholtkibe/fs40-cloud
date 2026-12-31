@@ -372,9 +372,12 @@
    "score": "2-1"
   },
   "ve0kn1Pj": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798749003640
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798749003640,
+   "why": "Condition 1 failed 3(1) - 9(4)",
+   "decidedAt": 1798750489598,
+   "score": "0-0"
   },
   "EReq8rnA": {
    "status": "done",
@@ -425,7 +428,7 @@
    "score": "1-0"
   }
  },
- "summarySent": false,
+ "summarySent": true,
  "warnDay": "",
  "processedIncoming": "Waterhouse FC|56|Chapelton|17|jamaica/premier-league|02:00|2026-12-31|Jamaica Premier League\nRamtha Club|47|Doqarah|15|jordan/premier-league|15:00|2026-12-31|Jordan Premier League\nGAP Connah's Quay|50|Airbus UK|30|wales/cymru-premier|15:30|2026-12-31|Wales Premier\nDhofar Salalah|50|Sur Club|15|oman/professional-league|15:45|2026-12-31|Oman Professional League\nSimba|65|Polisi Tanzania|11|tanzania/ligi-kuu-bara|16:00|2026-12-31|Tanzania Ligi Kuu Bara\nAPR FC|65|Bugesera FC|13|rwanda/premier-league|16:00|2026-12-31|Rwanda Premier League\nZamalek SC|54|ENPPI Cairo|19|egypt/egypt-cup|16:00|2026-12-31|Egypt Cup\nAl-Karma|62|Gharraf|16|iraq/stars-league|16:30|2026-12-31|Iraq Stars League\nTahaddy Benghazi|49|Khaleej Sirte|20|libya/premier-league|16:30|2026-12-31|Libya Premier League\nAS Maniema Union|42|FC Renaissance du Congo|21|dr-congo/ligue-1|17:00|2026-12-31|DR Congo Ligue 1\nAmmanford|44|Trefelin BGC|24|wales/cymru-south|17:30|2026-12-31|Wales Premier\nWarrenpoint Town|62|Strabane Athletic|14|northern-ireland/nifl-championship|18:00|2026-12-31|Northern Ireland NIFL Championship\nPyramids|55|NBE|14|egypt/egypt-cup|18:00|2026-12-31|Egypt Cup\nAl Kholood Club|44|Al Hazm|33|saudi-arabia/saudi-professional-league|18:10|2026-12-31|Saudi Arabia Professional League\nAl Shomooa|42|Assabah SC|28|libya/premier-league|18:30|2026-12-31|Libya Premier League\nNaft Maysan|41|Karbalaa FC|14|iraq/stars-league|19:00|2026-12-31|Iraq Stars League\nHapoel Migdal HaEmek|42|Hapoel Tirat HaCarmel|17|israel/liga-alef-north|19:00|2026-12-31|Israel Liga Alef North\nHapoel Herzliya|47|Kfar Saba 1928|18|israel/liga-alef-south|19:00|2026-12-31|Israel Liga Alef South\nAS Douanes (MTN)|50|Nouakchott Academie|14|mauritania/super-d1|20:00|2026-12-31|Mauritania Ligue 1\nMount Pleasant|54|Cavalier FC|21|jamaica/premier-league|23:00|2026-12-31|Jamaica Premier League\nRacing United|40|Molynes United|33|jamaica/premier-league|23:00|2026-12-31|Jamaica Premier League\nTru-Juice|41|Tivoli Gardens|38|jamaica/premier-league|23:00|2026-12-31|Jamaica Premier League"
 }
