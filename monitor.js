@@ -27,6 +27,8 @@ const eatDate = ts => new Date(ts).toLocaleDateString('en-CA', { timeZone: 'Afri
 // ---------- files & git ----------
 const readJSON = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 const sh = c => execSync(c, { stdio: 'pipe' }).toString();
+// give git a name so pull --rebase works after a new list is pushed mid-run
+try { sh('git config user.name fs40-bot && git config user.email fs40-bot@users.noreply.github.com'); } catch (e) {}
 let M = readJSON('matches.json', { matches: {} });
 let S = readJSON('state.json', { matches: {}, summarySent: true, warnDay: '', lateWarned: {}, processedIncoming: '' });
 
