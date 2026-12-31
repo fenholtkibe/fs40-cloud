@@ -1,9 +1,1 @@
-MSC Limited Dhaka|55|Brothers Union|19|bangladesh/premier-league|11:30|2027-01-01|Bangladesh Premier League
-FC Nazareth Ilit|41|Ironi Nesher|25|israel/liga-alef-north|13:30|2027-01-01|Israel Liga Alef North
-FC Karmiel Safed|62|Hapoel Ironi Arraba|14|israel/liga-alef-north|14:00|2027-01-01|Israel Liga Alef North
-Hurriya Aleppo|44|Jaish Damascus|30|syria/premier-league|15:00|2027-01-01|Syria Premier League
-Nawa'ir Hama|49|Jihad (SYR)|20|syria/premier-league|15:00|2027-01-01|Syria Premier League
-Ahi Nazareth|49|Maccabi Kabilio Jaffa|31|israel/leumit-league|16:00|2027-01-01|Israel Liga Leumit
 Bnei Yehuda|64|Hapoel Acre|10|israel/leumit-league|16:00|2027-01-01|Israel Liga Leumit
-Halaba Ketema|40|Awassa Kenema|23|ethiopia/premier-league|16:00|2027-01-01|Ethiopia Premier League
-Pen-y-Bont FC|57|Cambrian & Clydach|25|wales/cymru-premier|17:30|2027-01-01|Wales Premier
