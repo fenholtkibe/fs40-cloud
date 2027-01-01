@@ -502,8 +502,13 @@
    "score": "1-1"
   },
   "EHYRVHg2": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "alert",
+   "firstPoll": 1798803002884,
+   "why": "qualified",
+   "decidedAt": 1798803953367,
+   "score": "0-0",
+   "alertPending": true
   },
   "CMocyVYi": {
    "status": "pending",
@@ -639,7 +644,8 @@
   },
   "bRogZj0f": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798803002884
   },
   "pGgBDRto": {
    "status": "pending",
