@@ -729,8 +729,12 @@
    "score": "0-2"
   },
   "EVuRHc6j": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798835412518,
+   "why": "Condition 1 failed 7(5) - 2(0)",
+   "decidedAt": 1798836592386,
+   "score": "3-0"
   },
   "rLjSDcXH": {
    "status": "done",
