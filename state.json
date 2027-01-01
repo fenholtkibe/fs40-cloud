@@ -664,9 +664,12 @@
    "score": "0-0"
   },
   "lp8uJmJN": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798806612864
+   "status": "done",
+   "result": "nostats",
+   "firstPoll": 1798806612864,
+   "why": "HT stats not readable",
+   "decidedAt": 1798807798286,
+   "score": "0-0"
   },
   "YZnmQxtC": {
    "status": "pending",
