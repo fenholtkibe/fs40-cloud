@@ -533,13 +533,17 @@
    "firstPoll": 1798810214241
   },
   "G66rpSvB": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798811109918
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798811109918,
+   "why": "Condition 1 failed 3(2) - 5(5)",
+   "decidedAt": 1798812314354,
+   "score": "0-2"
   },
   "8EQPKqe4": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798812014382
   },
   "CMorptam": {
    "status": "pending",
