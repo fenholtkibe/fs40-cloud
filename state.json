@@ -520,8 +520,12 @@
    "score": "0-0"
   },
   "GWy1gqYj": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798808401775,
+   "why": "Condition 1 failed 5(2) - 7(1)",
+   "decidedAt": 1798809445670,
+   "score": "2-0"
   },
   "CMgXPK8l": {
    "status": "pending",
