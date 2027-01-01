@@ -452,9 +452,12 @@
    "score": "0-0"
   },
   "A7hKFJ25": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798794001909
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798794001909,
+   "why": "Condition 1 failed 6(4) - 2(1)",
+   "decidedAt": 1798795269406,
+   "score": "1-0"
   },
   "IazDHuYh": {
    "status": "done",
