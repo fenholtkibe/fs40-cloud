@@ -486,8 +486,12 @@
    "score": "0-3"
   },
   "CSKPZXy8": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798799408049,
+   "why": "Condition 1 failed 5(4) - 6(3)",
+   "decidedAt": 1798800511554,
+   "score": "1-0"
   },
   "v5m9V8aJ": {
    "status": "pending",
