@@ -691,9 +691,11 @@
    "score": "0-1"
   },
   "xWFdZrAc": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798821003729
+   "status": "done",
+   "result": "missed",
+   "firstPoll": 1798821003729,
+   "why": "missed the half-time window",
+   "decidedAt": 1798826235063
   },
   "YDagX2GE": {
    "status": "pending",
