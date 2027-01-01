@@ -479,7 +479,8 @@
   },
   "YiSGNyde": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798795809019
   },
   "CSKPZXy8": {
    "status": "pending",
