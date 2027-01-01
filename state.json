@@ -508,7 +508,8 @@
    "why": "qualified",
    "decidedAt": 1798803953367,
    "score": "0-0",
-   "alertPending": true
+   "alertPending": false,
+   "alertSent": true
   },
   "CMocyVYi": {
    "status": "pending",
