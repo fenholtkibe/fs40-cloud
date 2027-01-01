@@ -463,7 +463,8 @@
    "why": "qualified",
    "decidedAt": 1798795228531,
    "score": "0-0",
-   "alertPending": true
+   "alertPending": false,
+   "alertSent": true
   },
   "jofzCy2U": {
    "status": "done",
