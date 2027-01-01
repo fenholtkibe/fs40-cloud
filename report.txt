@@ -1,243 +1,46 @@
-LOAD REPORT 2027-01-01T18:18:13.607Z
-Added: 188
+LOAD REPORT 2027-01-01T18:21:21.323Z
+Added: 22
 
-Loaded (188):
-07:00 Wellington Phoenix v Newcastle Jets
-08:50 Sydney W v Brisbane Roar W
-10:00 WS Wanderers W v Adelaide W
-10:00 Eastern District v Lee Man Warriors
-10:30 Taichung Blue W v Taipei Bravo W
-11:30 Abahani Limited v Fortis
-11:30 Dhaka Wanderers v Rahmatgonj MFS
-12:00 Hantharwady Utd v Dagon
-13:00 Lecce U20 v Empoli U20
-13:00 Kowloon City v Shatin
-14:00 Al Shorta v Al Ittihad Aleppo
-15:00 Guilsfield v Newtown
-15:00 Mirandes v Cultural Leonesa
-15:15 Melaka FC v Terengganu
-15:30 Brighton v Manchester Utd
-15:30 Dundee FC v Dundee Utd
-15:30 Iraklis Yerolakkou v M.E.A.P. Nisou
-15:30 Kitiou v Achnas
-15:30 Ethiopia Nigd Bank v Sheger Ketema
-15:30 Karonga United v Silver Strikers
-15:30 Blue Eagles v Kamuzu Barracks
-15:30 Mighty Wanderers v Civo Utd
-15:50 Emirates Club v Forte Virtus
-15:50 Dibba Al Fujairah v Dubai City
-15:55 Al Ittifaq v Al Bataeh
-16:00 Rayo Vallecano v Atl. Madrid
-16:00 Eibar v Real Sociedad B
-16:00 Maccabi Haifa v Kiryat Shmona
-16:00 Selangor v Kelantan Red Warrior
-16:00 Chanmari v Real Kashmir
-16:00 Wealdstone v Aldershot
-16:00 Olympique Beja v Club Africain
-16:00 Esperance Tunis v CA Bizertin
-16:00 AS Marsa v Stade Tunisien
-16:00 Biskra v Olympique Akbou
-16:00 Zanaco v Trident
-16:00 Konkola v Makeni All Stars
-16:00 Mufulira v Green Buffaloes
-16:00 Welayta Dicha v Sidama Bunna
-16:00 Welwalo Adigrat v Ethiopia Bunna
-16:15 Lusail v Al Bidda
-16:30 Al Faisaly v Al Riyadh
-16:30 Forli v Sambenedettese
-16:30 Torres v Livorno
-16:30 Spezia v Grosseto
-17:00 Fiorentina v Lazio
-17:00 Torino v Venezia
-17:00 Pontardawe v Llanelli
-17:00 Baglan Dragons v Llantwit Major
-17:00 Bala v Porthmadog
-17:00 Ynyshir Albions v Caerau Ely
-17:00 Pure Swansea v Afan Lido
-17:00 Ruthin v Buckley
-17:00 Mold Alexandra v Brickfield
-17:00 Holyhead v Rhyl
-17:00 Gresford v Llanuwchllyn
-17:00 Caersws FC v Penrhyncoch
-17:00 Bangor 1876 v Denbigh
-17:00 Cesena U20 v Parma U20
-17:00 Albinoleffe U20 v Inter U20
-17:30 FC Libreville v CF Mounana
-17:30 Oyem AC v Mangasport
-17:30 Ogooue v Lozo
-16:30 Olympique Khouribga v USM Oujda
-17:30 Chabab Mohammedia v Dcheira
-18:00 Nottingham v Fulham
-18:00 Liverpool v Coventry
-18:00 Brentford v Crystal Palace
-18:00 Arsenal v Ipswich
-18:00 Falkirk v Hibernian
-18:00 Hearts v Kilmarnock
-18:00 Cambridge Utd v Mansfield
-18:00 Stockport County v Burton
-18:00 Plymouth v Luton
-18:00 Northampton v Bristol Rovers
-18:00 Bangor FC v Portadown
-18:00 Larne v Ballymena
-18:00 Dungannon v Limavady
-18:00 Crusaders v Linfield
-18:00 Coleraine v Carrick Rangers
-18:00 APOEL v Anorthosis
-18:00 Queen's Park v Ayr
-18:00 Morton v Livingston
-18:00 Stenhousemuir v Partick Thistle
-18:00 Raith v Arbroath
-18:00 East Fife v Hamilton
-18:00 Queen of South v Alloa
-18:00 Peterhead v Ross County
-18:00 Annagh v Dundela
-18:00 Moyola v Institute
-18:00 Stirling v Dumbarton
-18:00 Annan v Spartans
-18:00 Forfar Athletic v Kelty Hearts
-18:00 Quorn v Ilkeston
-18:00 Guiseley v Emley
-18:00 Cleethorpes v Gainsborough
-18:00 Bury v Hyde
-18:00 Bamber Bridge v Warrington Rylands
-18:00 Avro v FC United
-18:00 Ashton Utd v Curzon Ashton
-18:00 Alfreton v Whitby
-18:00 Redcar Athletic v Stockton
-18:00 AFC Fylde v Boreham Wood
-18:00 Boston Utd v Eastleigh
-18:00 Worthing v Kidderminster
-18:00 Woking v Scunthorpe
-18:00 Tamworth v Gateshead
-18:00 Sutton v Harrogate
-18:00 FC Halifax v Southend
-18:00 Carlisle v Solihull Moors
-18:00 Buxton v Darlington
-18:00 Spennymoor v Worksop
-18:00 South Shields v Radcliffe
-18:00 Scarborough v Chester
-18:00 Morecambe v Hebburn Town
-18:00 Merthyr Town v Harborough
-18:00 Braintree v Ebbsfleet
-18:00 Billericay v Folkestone
-18:00 AFC Totton v Truro
-18:00 Weston-super-Mare v Slough
-18:00 Torquay v Farnborough
-18:00 Maidenhead v Salisbury
-18:00 Horsham FC v Hemel Hempstead
-18:00 Hampton & Richmond v Tonbridge
-18:00 Farnham v Walton & Hersham
-18:00 Chesham v Dorking
-18:00 Havant & W v Chichester
-18:00 Chippenham v Malvern Town
-18:00 Stamford v Kettering
-18:00 Leiston v Bury Town
-18:00 Leighton Town v Real Bedford
-18:00 Leamington v Stourbridge
-18:00 Hitchin v Bishop's Stortford
-18:00 Halesowen v Redditch
-18:00 Bromsgrove v Worcester
-18:00 Banbury v Anstey Nomads
-18:00 Taunton v Yate Town
-18:00 Torina v Tropezon
-18:00 Formartine Utd v Invergordon
-18:00 Forres Mechanics v Lossiemouth
-18:00 Berwick v Gala Fairydean
-18:00 Bo'ness United v Linlithgow Rose
-18:00 Brechin v Lochee United
-18:00 Cowdenbeath v Hill Of Beath
-18:00 Dunipace v Stirling University
-18:00 Tranent v Musselburgh
-18:00 Broxburn Athletic v East Stirlingshire
-18:00 Cumnock Juniors v Auchinleck Talbot
-18:00 Largs Thistle v Beith
-18:00 Pollok v Clydebank FC
-18:00 Kilwinning Rangers v Troon FC
-18:00 Stade Migoveen v US Oyem
-18:00 MC Alger v USM Alger
-18:30 Netanya v Hap. Ramat Gan
-19:00 Al Wasl v Al Nasr
-19:00 Brest v Marseille
-19:00 Pafos v AEK Larnaca
-19:00 Al Markhiya v Al Khor
-19:00 Onze Createurs v Real Bamako
-19:00 Bakaridjan v Stade Malien
-19:15 Ports Authority v Bo Rangers
-19:30 Cosenza v Audace Cerignola
-19:30 Monopoli v Altamura
-19:30 Al Majd v Al Ittihad Misurata
-20:00 AS Roma v Frosinone
-20:00 Nea Salamis v AEL Limassol
-20:00 Ittihad Khemisset v Jeunesse Massira
-20:30 Real Sociedad v Osasuna
-20:30 Valladolid v Burgos CF
-20:30 Maccabi Petah Tikva v Beitar Jerusalem
-20:45 Dep. Fabril v Pontevedra
-20:45 Unionistas v UD Logrones
-21:00 Dunkerque v Boulogne
-21:00 Rodez v Red Star
-21:00 Montpellier v Guingamp
-21:00 Glentoran v Cliftonville
-21:00 M. Ironi Kiryat Malachi v Ramat Hasharon
-21:00 Hapoel Mahane Yehuda v Tzeirei Tira
-16:00 Namungo v Singida Black Stars
-22:30 Sport Recife v Decisao
-22:45 Monza v AC Milan
-23:00 Espanyol v Barcelona
-23:00 Toulouse v Angers
-23:00 Monaco v Nice
-23:00 Lorient v Auxerre
-23:00 Troyes v Rennes
-23:00 Hercules v Alcorcon
-23:30 Sporting CP v Santa Clara
-Not found (25):
+Loaded (22):
+14:00 Life FC v Moi Kompong Dewa
+14:00 NagaWorld v Tiffy Army
+15:50 Al Thaid v Al Urooba
+15:55 United FC v Al Ain
+16:00 MUZA v Nchanga Rangers
+16:30 Al Madina v Asswehly
+17:30 Aberystwyth v Carmarthen Town
+18:00 Dulwich Hamlet v Leatherhead
+18:00 Chatham v Dartford
+18:00 Carshalton v Three Bridges
+18:00 Burgess Hill v Whitehawk
+18:00 Aveley v Stanway
+18:00 Whyteleafe v Ramsgate
+18:00 Welling v Cray Wanderers
+18:00 St. Albans v Cheshunt
+18:00 Maldon & Tiptree v Brentwood
+18:00 Enfield Town v Wingate & Finchley
+18:00 Eastbourne Boro v Lewes
+19:00 Military Union v Al Afreeki
+19:30 Al Qadsiah v Al Khaleej
+19:30 Gimnastic v Rayo Majadahonda
+22:00 St. Georges Colts v YMSC
+Not found (7):
 Nam Dinh FC v Phú Thọ (Vietnam National Cup)
 Athletic Club U20 v América SP U20 (Brazil Copa Sao Paulo de Juniores)
-Aberystwyth Town v Carmarthen Town (Wales Cymru Championship)
+Shabab Riyadh v Al Dir'iya (Saudi Arabia Professional League)
 Issa Town v Ittihad Al Reef (Bahrain 2nd Division)
 Ittihad (BHR) v Budaiya (Bahrain 2nd Division)
-Leatherhead v Dulwich Hamlet (England Isthmian League)
-Dartford v Chatham Town (England Isthmian League)
-Three Bridges v Carshalton (England Isthmian League)
-Burgess Hill v Whitehawk FC (England Isthmian League)
-Aveley FC v Stanway Rovers FC (England Isthmian League)
-Ramsgate v AFC Whyteleafe (England Isthmian League)
-Welling Utd v Cray Wanderers (England Isthmian League)
-St Albans City v Cheshunt FC (England Isthmian League)
-Brentwood Town v Maldon Town (England Isthmian League)
-Enfield Town v Wingate & Finchley (England Isthmian League)
-Eastbourne v Lewes FC (England Isthmian League)
-Hartlepool Utd v AFC Hornchurch (England National League)
-Caledonian Braves v Newton Stewart (Scotland Lowland League)
-Selaya FC v Solares-Medio C. (Spain Tercera Division Group 3 - Cantabria)
-Clachnacuddin v Keith FC (Scotland Highland League)
-Fraserburgh FC v Nairn County (Scotland Highland League)
-Deveronvale FC v Rothes FC (Scotland Highland League)
 Bahrain Club v Qalali (Bahrain 2nd Division)
 Gremio U20 v Araucária U20 (Brazil Copa Sao Paulo de Juniores)
-Saint George's Colts v YMSC (Bermuda Premier Division)
-Mismatched pairing (not loaded) (12):
-Police Commissary v Life Sihanoukville 14:00 -> Flashscore has Life FC v Moi Kompong Dewa 14:00
-Nagaworld FC v National Defense 14:00 -> Flashscore has NagaWorld v Tiffy Army 14:00
-Akritas v Halkanoras Idaliou 15:30 -> Flashscore has Digenis Akritas v Ermis 15:30
-Al Oruba (UAE) v Al Thaid 15:50 -> Flashscore has Al Thaid v Al Urooba 15:50
-Al Ain v Dubai United 15:55 -> Flashscore has United FC v Al Ain 15:55
-Man Utd Zambia v Nchanga Rangers 16:00 -> Flashscore has MUZA v Nchanga Rangers 16:00
-Al Swehly SC v Al Madina Tripoli 16:30 -> Flashscore has Al Madina v Asswehly 16:30
-Shabab Riyadh v Al Dir'iya 17:55 -> Flashscore has Al Faisaly v Al Riyadh 16:30
-Inverurie Loco Works v Strathspey Thistle 19:00 -> Flashscore has Formartine Utd v Invergordon 18:00
-Military Union SC v Al Afriqi Derna SC 19:00 -> Flashscore has Military Union v Al Afreeki 19:00
-Qadisiya Khubar v Al Khaleej Club 19:30 -> Flashscore has Al Qadsiah v Al Khaleej 19:30
-CG Tarragona v Rayo Majadahonda 19:30 -> Flashscore has Gimnastic v Rayo Majadahonda 19:30
+Mismatched pairing (not loaded) (0):
+-
 Outside 40-85% (0):
 -
 Equal % (0):
 -
 Finished / >60 min past kickoff (0):
 -
-Kickoff time differs (Flashscore used) (3):
-Olympique Khouribga v USM Oujda: list 17:30, Flashscore 16:30
-Al Wasl v Al Nasr: list 18:45, Flashscore 19:00
-Namungo v Singida Black Stars: list 21:00, Flashscore 16:00
+Kickoff time differs (Flashscore used) (0):
+-
 Already loaded (0):
 -
