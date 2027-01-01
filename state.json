@@ -436,8 +436,12 @@
    "score": "0-1"
   },
   "tbF42Y3L": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798785007873,
+   "why": "Condition 1 failed 2(1) - 5(2)",
+   "decidedAt": 1798786136637,
+   "score": "1-1"
   },
   "KOpL903t": {
    "status": "pending",
