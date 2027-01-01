@@ -587,9 +587,12 @@
    "score": "1-0"
   },
   "KnyWb5AT": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798817415180
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798817415180,
+   "why": "Condition 1 failed 15(8) - 2(1)",
+   "decidedAt": 1798818509697,
+   "score": "4-0"
   },
   "WrW749th": {
    "status": "done",
