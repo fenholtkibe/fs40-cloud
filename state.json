@@ -698,9 +698,12 @@
    "result": null
   },
   "0MluSbBa": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798810214241
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798810214241,
+   "why": "Condition 1 failed 15(4) - 0(0)",
+   "decidedAt": 1798811380349,
+   "score": "1-0"
   }
  },
  "summarySent": false,
