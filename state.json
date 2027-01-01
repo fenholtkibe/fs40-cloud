@@ -543,9 +543,11 @@
    "score": "0-2"
   },
   "8EQPKqe4": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798812014382
+   "status": "done",
+   "result": "missed",
+   "firstPoll": 1798812014382,
+   "why": "missed the half-time window",
+   "decidedAt": 1798818316787
   },
   "CMorptam": {
    "status": "done",
