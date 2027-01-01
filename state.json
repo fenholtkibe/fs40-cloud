@@ -453,15 +453,21 @@
   },
   "A7hKFJ25": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798794001909
   },
   "IazDHuYh": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798794001909
   },
   "jofzCy2U": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_formfail",
+   "firstPoll": 1798794001909,
+   "why": "passed C1, form failed (Arambagh LDWLL, PWD Sports Club LLLLD) 0(0) - 0(0)",
+   "decidedAt": 1798795142810,
+   "score": "0-0"
   },
   "YiSGNyde": {
    "status": "pending",
@@ -597,7 +603,8 @@
   },
   "rLjSDcXH": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798794001909
   },
   "6iVJXwPk": {
    "status": "pending",
