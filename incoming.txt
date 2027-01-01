@@ -1,225 +1,29 @@
-Wellington Phoenix|63|Newcastle Jets|18|australia/a-league|07:00|2027-01-02|Australia A-League
-Sydney W|41|Brisbane Roar W|34|australia/a-league-women|08:50|2027-01-02|Australia A-League Women
-Adelaide United W|42|WS Wanderers W|24|australia/a-league-women|10:00|2027-01-02|Australia A-League Women
-Lee Man FC|61|Eastern District SA|17|hong-kong/premier-league|10:00|2027-01-02|Hong Kong Premier League
-Taichung Blue Whale W|61|Taipei Bear W|13|taiwan/mulan-football-league-women|10:30|2027-01-02|Taiwan Mulan Football League Women
-Fortis|40|Abahani Dhaka|23|bangladesh/premier-league|11:30|2027-01-02|Bangladesh Premier League
-Rahmatganj MFS|66|Dhaka Wanderers|13|bangladesh/premier-league|11:30|2027-01-02|Bangladesh Premier League
-Dagon FC|40|Hantharwady United|36|myanmar/national-league|12:00|2027-01-02|Myanmar National League
-Lecce U19|43|Empoli U19|12|italy/primavera-1|13:00|2027-01-02|Italy Primavera 1
-Kowloon City|43|Shatin SA|27|hong-kong/premier-league|13:00|2027-01-02|Hong Kong Premier League
-Ittihad Aleppo|50|Shorta Damascus|19|syria/premier-league|14:00|2027-01-02|Syria Premier League
-Nam Dinh FC|52|Phú Thọ|22|vietnam/national-cup|14:00|2027-01-02|Vietnam National Cup
+Nam Dinh FC|52|Phú Thọ|22|vietnam/cup|14:00|2027-01-02|Vietnam National Cup
 Police Commissary|40|Life Sihanoukville|18|cambodia/c-league|14:00|2027-01-02|Cambodia Premier League
 Nagaworld FC|67|National Defense|13|cambodia/c-league|14:00|2027-01-02|Cambodia Premier League
-Athletic Club U20|41|América SP U20|28|brazil/copa-sao-paulo-de-juniores|14:45|2027-01-02|Brazil Copa Sao Paulo de Juniores
-Newtown AFC|47|Guilsfield|21|wales/cymru-north|15:00|2027-01-02|Wales Cymru Championship
-Mirandés|40|Cultural Leonesa|28|spain/primera-rfef-group-1|15:00|2027-01-02|Spain Primera División RFEF
-Terengganu|54|Melaka|21|malaysia/super-league|15:15|2027-01-02|Malaysia Super League
-Brighton|58|Manchester United|17|england/premier-league|15:30|2027-01-02|England Premier League
-Dundee United|41|Dundee|30|scotland/premiership|15:30|2027-01-02|Scotland Premiership
-Akritas|41|Halkanoras Idaliou|22|cyprus/division-2|15:30|2027-01-02|Cyprus Second Division
-MEAP Nisou|45|Iraklis Yerolakkos|22|cyprus/division-2|15:30|2027-01-02|Cyprus Second Division
-Ethnikos Achnas|62|Spartakos Kitiou|18|cyprus/division-2|15:30|2027-01-02|Cyprus Second Division
-Ethiopia Nigd Bank|49|Sheger Ketema|20|ethiopia/premier-league|15:30|2027-01-02|Ethiopia Premier League
-Silver Strikers|61|Karonga United|10|malawi/super-league|15:30|2027-01-02|Malawi Super League
-Blue eagles Malawi|51|Kamuzu Barracks|19|malawi/super-league|15:30|2027-01-02|Malawi Super League
-Mighty Wanderers|46|CIVO United|20|malawi/super-league|15:30|2027-01-02|Malawi Super League
-Forte Virtus|43|Emirates Club|27|united-arab-emirates/division-1|15:50|2027-01-02|UAE Division 1
-Dubba Al Fujairah|72|Dubai City Club|11|united-arab-emirates/division-1|15:50|2027-01-02|UAE Division 1
+Athletic Club U20|41|América SP U20|28|brazil/copa-sao-paulo-de-futebol-junior|14:45|2027-01-02|Brazil Copa Sao Paulo de Juniores
 Al Oruba (UAE)|63|Al Thaid|14|united-arab-emirates/division-1|15:50|2027-01-02|UAE Division 1
 Al Ain|50|Dubai United|15|united-arab-emirates/uae-league|15:55|2027-01-02|UAE Football League
-Bataeh SC|53|Ittifaq|15|united-arab-emirates/division-1|15:55|2027-01-02|UAE Division 1
-Atlético Madrid|56|Rayo Vallecano|21|spain/laliga|16:00|2027-01-02|Spain La Liga
-Eibar|63|Real Sociedad B|12|spain/laliga2|16:00|2027-01-02|Spain Segunda Division
-Maccabi Haifa|49|Ironi Kiryat Shmona|23|israel/ligat-ha-al|16:00|2027-01-02|Israel Premier League
-Selangor FA|84|Kelantan Red Warrior|11|malaysia/super-league|16:00|2027-01-02|Malaysia Super League
-Chanmari|44|Real Kashmir|33|india/i-league|16:00|2027-01-02|India I-League
-Wealdstone|43|Aldershot Town|29|england/national-league|16:00|2027-01-02|England National League
-Club Africain Tunis|56|Olympique Béja|10|tunisia/ligue-professionnelle-1|16:00|2027-01-02|Tunisia Ligue Professionnelle 1
-Esperance ST|51|CA Bizertin|19|tunisia/ligue-professionnelle-1|16:00|2027-01-02|Tunisia Ligue Professionnelle 1
-Stade Tunisien|50|AS Marsa|18|tunisia/ligue-professionnelle-1|16:00|2027-01-02|Tunisia Ligue Professionnelle 1
-Olympique Akbou|64|US Biskra|11|algeria/ligue-1|16:00|2027-01-02|Algeria Ligue 1
-Zanaco FC|58|Trident|23|zambia/super-league|16:00|2027-01-02|Zambia Premier League
-Konkola Blades|81|Makeni All Stars|5|zambia/super-league|16:00|2027-01-02|Zambia Premier League
 Man Utd Zambia|53|Nchanga Rangers|18|zambia/super-league|16:00|2027-01-02|Zambia Premier League
-Green Buffaloes|44|Mufulira Wanderers|20|zambia/super-league|16:00|2027-01-02|Zambia Premier League
-Sidama Bunna|53|Welayta Dicha|14|ethiopia/premier-league|16:00|2027-01-02|Ethiopia Premier League
-Ethiopian Coffee|42|Welwalo Adigrat Uni|20|ethiopia/premier-league|16:00|2027-01-02|Ethiopia Premier League
-Al Bidda SC|42|Lusail City FC|27|qatar/emir-cup|16:15|2027-01-02|Qatar Emir Cup
-Al Faisaly (KSA)|45|Al Riyadh SC|17|saudi-arabia/saudi-professional-league|16:30|2027-01-02|Saudi Arabia Professional League
-Forli FC|48|Sambenedettese|28|italy/serie-c-group-b|16:30|2027-01-02|Italy Serie C
-Sassari Torres|54|Livorno|25|italy/serie-c-group-b|16:30|2027-01-02|Italy Serie C
-Spezia|51|US Grosseto|22|italy/serie-c-group-b|16:30|2027-01-02|Italy Serie C
 Al Swehly SC|43|Al Madina Tripoli|23|libya/premier-league|16:30|2027-01-02|Libya Premier League
-Lazio|71|Fiorentina|11|italy/serie-a|17:00|2027-01-02|Italy Serie A
-Torino|42|Venezia|24|italy/serie-a|17:00|2027-01-02|Italy Serie A
-Pontardawe Town|44|Llanelli AFC|33|wales/cymru-south|17:00|2027-01-02|Wales Cymru Championship
-Baglan Dragons|50|Llantwit Major|24|wales/cymru-south|17:00|2027-01-02|Wales Cymru Championship
-Bala Town|54|Porthmadog|21|wales/cymru-north|17:00|2027-01-02|Wales Cymru Championship
-Caerau Ely|44|Ynyshir Albions|25|wales/cymru-south|17:00|2027-01-02|Wales Cymru Championship
-Swansea Univ.|67|Afan Lido|16|wales/cymru-south|17:00|2027-01-02|Wales Cymru Championship
-Buckley Town|40|Ruthin Town|38|wales/cymru-north|17:00|2027-01-02|Wales Cymru Championship
-Mold Alexandra|51|Brickfield Rangers|27|wales/cymru-north|17:00|2027-01-02|Wales Cymru Championship
-Rhyl FC|40|Holyhead Hotspur|37|wales/cymru-north|17:00|2027-01-02|Wales Cymru Championship
-Llanuwchllyn|46|Gresford Athletic|37|wales/cymru-north|17:00|2027-01-02|Wales Cymru Championship
-Caersws FC|63|Penrhyncoch|18|wales/cymru-north|17:00|2027-01-02|Wales Cymru Championship
-Bangor City|50|Denbigh Town|31|wales/cymru-north|17:00|2027-01-02|Wales Cymru Championship
-Parma U19|55|Cesena U19|22|italy/primavera-1|17:00|2027-01-02|Italy Primavera 1
-Inter U19|46|AlbinoLeffe U19|25|italy/primavera-1|17:00|2027-01-02|Italy Primavera 1
-Aberystwyth Town|46|Carmarthen Town|26|wales/cymru-north|17:30|2027-01-02|Wales Cymru Championship
-FC 105 Libreville|51|CF Mounana|28|gabon/championnat-d1|17:30|2027-01-02|Gabon Championnat National D1
-AS Mangasport|55|Oyem AC|30|gabon/championnat-d1|17:30|2027-01-02|Gabon Championnat National D1
-Ogooue|61|Lozo Sport FC|20|gabon/championnat-d1|17:30|2027-01-02|Gabon Championnat National D1
-OC Khourigba|43|USM Oujda|22|morocco/botola-2|17:30|2027-01-02|Morocco Botola 2
-Olympique Dcheira|50|Chabab Mohammédia|28|morocco/botola-2|17:30|2027-01-02|Morocco Botola 2
-Shabab Riyadh|51|Al Dir'iya|17|saudi-arabia/saudi-professional-league|17:55|2027-01-02|Saudi Arabia Professional League
-Nottingham Forest|46|Fulham|22|england/premier-league|18:00|2027-01-02|England Premier League
-Liverpool|67|Coventry City|13|england/premier-league|18:00|2027-01-02|England Premier League
-Brentford|48|Crystal Palace|22|england/premier-league|18:00|2027-01-02|England Premier League
-Arsenal|75|Ipswich Town|7|england/premier-league|18:00|2027-01-02|England Premier League
-Falkirk FC|40|Hibernian|30|scotland/premiership|18:00|2027-01-02|Scotland Premiership
-Hearts|55|Kilmarnock|29|scotland/premiership|18:00|2027-01-02|Scotland Premiership
-Cambridge Utd|47|Mansfield|20|england/league-one|18:00|2027-01-02|England League One
-Stockport County|54|Burton Albion|22|england/league-one|18:00|2027-01-02|England League One
-Luton Town|46|Plymouth Argyle|25|england/league-one|18:00|2027-01-02|England League One
-Northampton Town|44|Bristol Rovers|21|england/league-two|18:00|2027-01-02|England League Two
-Bangor FC|41|Portadown FC|24|northern-ireland/nifl-premiership|18:00|2027-01-02|Northern Ireland NIFL Premiership
-Larne|42|Ballymena United|23|northern-ireland/nifl-premiership|18:00|2027-01-02|Northern Ireland NIFL Premiership
-Dungannon Swifts|55|Limavady United|17|northern-ireland/nifl-premiership|18:00|2027-01-02|Northern Ireland NIFL Premiership
-Linfield Belfast|50|Crusaders Belfast|17|northern-ireland/nifl-premiership|18:00|2027-01-02|Northern Ireland NIFL Premiership
-Coleraine FC|62|Carrick Rangers|14|northern-ireland/nifl-premiership|18:00|2027-01-02|Northern Ireland NIFL Premiership
-APOEL|54|Anorthosis FC|28|cyprus/cyprus-league|18:00|2027-01-02|Cyprus First Division
-Ayr United|45|Queen's Park FC|25|scotland/championship|18:00|2027-01-02|Scotland Championship
-Livingston|57|Greenock Morton|25|scotland/championship|18:00|2027-01-02|Scotland Championship
-Partick Thistle|56|Stenhousemuir FC|20|scotland/championship|18:00|2027-01-02|Scotland Championship
-Raith Rovers|44|Arbroath FC|27|scotland/championship|18:00|2027-01-02|Scotland Championship
-Hamilton Academical|54|East Fife|11|scotland/league-one|18:00|2027-01-02|Scotland League One
-Queen of the South|44|Alloa Athletic|25|scotland/league-one|18:00|2027-01-02|Scotland League One
-Ross County|68|Peterhead FC|10|scotland/league-one|18:00|2027-01-02|Scotland League One
-Annagh United|53|Dundela FC|26|northern-ireland/nifl-championship|18:00|2027-01-02|Northern Ireland NIFL Championship
-Institute FC|57|Moyola Park|18|northern-ireland/nifl-championship|18:00|2027-01-02|Northern Ireland NIFL Championship
-Issa Town|63|Ittihad Al Reef|15|bahrain/division-2|18:00|2027-01-02|Bahrain 2nd Division
-Ittihad (BHR)|43|Budaiya|28|bahrain/division-2|18:00|2027-01-02|Bahrain 2nd Division
-Stirling Albion|41|Dumbarton FC|29|scotland/league-two|18:00|2027-01-02|Scotland League Two
-Spartans FC|58|Annan Athletic|20|scotland/league-two|18:00|2027-01-02|Scotland League Two
-Kelty Hearts|47|Forfar Athletic|29|scotland/league-two|18:00|2027-01-02|Scotland League Two
-Leatherhead|40|Dulwich Hamlet|29|england/isthmian-league|18:00|2027-01-02|England Isthmian League
-Dartford|51|Chatham Town|28|england/isthmian-league|18:00|2027-01-02|England Isthmian League
-Three Bridges|45|Carshalton|34|england/isthmian-league|18:00|2027-01-02|England Isthmian League
-Burgess Hill|47|Whitehawk FC|19|england/isthmian-league|18:00|2027-01-02|England Isthmian League
-Aveley FC|64|Stanway Rovers FC|22|england/isthmian-league|18:00|2027-01-02|England Isthmian League
-Ramsgate|55|AFC Whyteleafe|26|england/isthmian-league|18:00|2027-01-02|England Isthmian League
-Welling Utd|54|Cray Wanderers|24|england/isthmian-league|18:00|2027-01-02|England Isthmian League
-St Albans City|63|Cheshunt FC|15|england/isthmian-league|18:00|2027-01-02|England Isthmian League
-Brentwood Town|41|Maldon Town|33|england/isthmian-league|18:00|2027-01-02|England Isthmian League
-Enfield Town|45|Wingate & Finchley|28|england/isthmian-league|18:00|2027-01-02|England Isthmian League
-Eastbourne|42|Lewes FC|22|england/isthmian-league|18:00|2027-01-02|England Isthmian League
-Quorn|68|Ilkeston Town|15|england/northern-premier-league|18:00|2027-01-02|England NPL Premier Division
-Guiseley AFC|59|AFC Emley|19|england/northern-premier-league|18:00|2027-01-02|England NPL Premier Division
-Cleethorpes Town|42|Gainsborough|31|england/northern-premier-league|18:00|2027-01-02|England NPL Premier Division
-Bury|41|Hyde FC|39|england/northern-premier-league|18:00|2027-01-02|England NPL Premier Division
-Warrington Rylands|54|Bamber Bridge|22|england/northern-premier-league|18:00|2027-01-02|England NPL Premier Division
-Avro|53|FC United|25|england/northern-premier-league|18:00|2027-01-02|England NPL Premier Division
-Curzon Ashton|65|Ashton United|19|england/northern-premier-league|18:00|2027-01-02|England NPL Premier Division
-Alfreton Town|63|Whitby Town|16|england/northern-premier-league|18:00|2027-01-02|England NPL Premier Division
-Redcar Athletic|58|Stockton Town|19|england/northern-premier-league|18:00|2027-01-02|England NPL Premier Division
-Boreham Wood|42|AFC Fylde|22|england/national-league|18:00|2027-01-02|England National League
-Eastleigh|48|Boston United|25|england/national-league|18:00|2027-01-02|England National League
-Worthing FC|52|Kidderminster|27|england/national-league|18:00|2027-01-02|England National League
-Woking|54|Scunthorpe Utd|25|england/national-league|18:00|2027-01-02|England National League
-Tamworth|48|Gateshead|22|england/national-league|18:00|2027-01-02|England National League
-Harrogate Town|41|Sutton United|34|england/national-league|18:00|2027-01-02|England National League
-Hartlepool Utd|50|AFC Hornchurch|23|england/national-league|18:00|2027-01-02|England National League
-Southend Utd|47|Halifax|24|england/national-league|18:00|2027-01-02|England National League
-Carlisle Utd|52|Solihull Moors|23|england/national-league|18:00|2027-01-02|England National League
-Buxton FC|53|Darlington 1883|27|england/national-league-north|18:00|2027-01-02|England National League North
-Worksop Town|53|Spennymoor Town|17|england/national-league-north|18:00|2027-01-02|England National League North
-South Shields|62|Radcliffe Borough|23|england/national-league-north|18:00|2027-01-02|England National League North
-Chester FC|52|Scarborough|16|england/national-league-north|18:00|2027-01-02|England National League North
-Morecambe|46|Hebburn Town|23|england/national-league-north|18:00|2027-01-02|England National League North
-Merthyr Town|49|Harborough Town|13|england/national-league-north|18:00|2027-01-02|England National League North
-Ebbsfleet Utd|60|Braintree Town|21|england/national-league-south|18:00|2027-01-02|England National League South
-Billericay|57|Folkestone Invicta|13|england/national-league-south|18:00|2027-01-02|England National League South
-Truro City|57|AFC Totton|18|england/national-league-south|18:00|2027-01-02|England National League South
-Weston-s-Mare|49|Slough Town|31|england/national-league-south|18:00|2027-01-02|England National League South
-Torquay United|50|Farnborough FC|16|england/national-league-south|18:00|2027-01-02|England National League South
-Salisbury City|46|Maidenhead Utd|22|england/national-league-south|18:00|2027-01-02|England National League South
-Horsham|46|Hemel Hempstead|18|england/national-league-south|18:00|2027-01-02|England National League South
-Tonbridge Angels|50|Hampton FC|26|england/national-league-south|18:00|2027-01-02|England National League South
-Walton & Hersham|40|Farnham Town|39|england/national-league-south|18:00|2027-01-02|England National League South
-Dorking Wanderers|58|Chesham United|20|england/national-league-south|18:00|2027-01-02|England National League South
-Chichester City|61|Havant & Waterlooville|21|england/southern-league-premier-south|18:00|2027-01-02|England SPL Premier Division
-Chippenham|58|Malvern Town|16|england/southern-league-premier-south|18:00|2027-01-02|England SPL Premier Division
-Kettering Town|46|Stamford|34|england/southern-league-premier-central|18:00|2027-01-02|England SPL Premier Division
-Leiston FC|43|Bury Town|37|england/southern-league-premier-central|18:00|2027-01-02|England SPL Premier Division
-Real Bedford|62|Leighton Town|22|england/southern-league-premier-central|18:00|2027-01-02|England SPL Premier Division
-Leamington|48|Stourbridge FC|28|england/southern-league-premier-central|18:00|2027-01-02|England SPL Premier Division
-Bishop's Stortford|42|Hitchin Town|40|england/southern-league-premier-central|18:00|2027-01-02|England SPL Premier Division
-Halesowen Town|40|Redditch Utd|37|england/southern-league-premier-central|18:00|2027-01-02|England SPL Premier Division
-Worcester|43|Bromsgrove Sporting|37|england/southern-league-premier-central|18:00|2027-01-02|England SPL Premier Division
-Anstey Nomads|60|Banbury United|21|england/southern-league-premier-central|18:00|2027-01-02|England SPL Premier Division
-Taunton|64|Yate Town|15|england/southern-league-premier-south|18:00|2027-01-02|England SPL Premier Division
-CD Tropezón|54|SD Torina|19|spain/tercera-rfef-group-3|18:00|2027-01-02|Spain Tercera Division Group 3 - Cantabria
-Formartine United|67|Invergordon|10|scotland/highland-league|18:00|2027-01-02|Scotland Highland League
-Forres Mechanics|41|Lossiemouth FC|26|scotland/highland-league|18:00|2027-01-02|Scotland Highland League
-Gala Fairydean|43|Berwick Rangers|35|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-Linlithgow Rose|58|Bo'ness United|30|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-Brechin City|44|Lochee United|43|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-Cowdenbeath|45|Hill of Beath FC|43|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-Stirling University|50|Dunipace|24|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-Tranent Juniors|43|Musselburgh Athletic|22|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-Broxburn Athletic|55|East Stirlingshire|25|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-Auchinleck Talbot|43|Cumnock Juniors|39|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-Largs Thistle|59|Beith Juniors|12|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-Clydebank FC|45|Pollok|17|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-Kilwinning Rangers|67|Troon|17|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-Caledonian Braves|66|Newton Stewart|21|scotland/lowland-league|18:00|2027-01-02|Scotland Lowland League
-US Oyem|43|Stade Migovéen|19|gabon/championnat-d1|18:00|2027-01-02|Gabon Championnat National D1
-MC Alger|57|USM Alger|12|algeria/super-cup|18:00|2027-01-02|Algeria Super Cup
-Maccabi Netanya|51|Hapoel Ramat Gan|18|israel/ligat-ha-al|18:30|2027-01-02|Israel Premier League
-Wasl Dubai|59|Al Nasr Dubai|17|united-arab-emirates/uae-league|18:45|2027-01-02|UAE Football League
-Selaya FC|47|Solares-Medio C.|22|spain/tercera-rfef-group-3|18:45|2027-01-02|Spain Tercera Division Group 3 - Cantabria
-Olympique Marseille|55|Brest|26|france/ligue-1|19:00|2027-01-02|France Ligue 1
-AEK Larnaka|44|Pafos|24|cyprus/cyprus-league|19:00|2027-01-02|Cyprus First Division
-Markhiya SC|40|Khor SC|31|qatar/emir-cup|19:00|2027-01-02|Qatar Emir Cup
-Clachnacuddin|42|Keith FC|35|scotland/highland-league|19:00|2027-01-02|Scotland Highland League
-Fraserburgh FC|64|Nairn County|13|scotland/highland-league|19:00|2027-01-02|Scotland Highland League
-Inverurie Loco Works|51|Strathspey Thistle|22|scotland/highland-league|19:00|2027-01-02|Scotland Highland League
-Deveronvale FC|48|Rothes FC|28|scotland/highland-league|19:00|2027-01-02|Scotland Highland League
+Aberystwyth Town|46|Carmarthen Town|26|wales/cymru-south|17:30|2027-01-02|Wales Cymru Championship
+Shabab Riyadh|51|Al Dir'iya|17|saudi-arabia/division-1|17:55|2027-01-02|Saudi Arabia Professional League
+Issa Town|63|Ittihad Al Reef|15|bahrain/division-1|18:00|2027-01-02|Bahrain 2nd Division
+Ittihad (BHR)|43|Budaiya|28|bahrain/division-1|18:00|2027-01-02|Bahrain 2nd Division
+Leatherhead|40|Dulwich Hamlet|29|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
+Dartford|51|Chatham Town|28|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
+Three Bridges|45|Carshalton|34|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
+Burgess Hill|47|Whitehawk FC|19|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
+Aveley FC|64|Stanway Rovers FC|22|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
+Ramsgate|55|AFC Whyteleafe|26|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
+Welling Utd|54|Cray Wanderers|24|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
+St Albans City|63|Cheshunt FC|15|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
+Brentwood Town|41|Maldon Town|33|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
+Enfield Town|45|Wingate & Finchley|28|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
+Eastbourne|42|Lewes FC|22|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
 Military Union SC|71|Al Afriqi Derna SC|7|libya/premier-league|19:00|2027-01-02|Libya Premier League
-AS Real Bamako|43|Onze Créateurs|15|mali/premiere-division|19:00|2027-01-02|Mali Première Division
-Stade Malien|48|AS Bakaridjan|17|mali/premiere-division|19:00|2027-01-02|Mali Première Division
-Bo Rangers|42|Ports Authority|16|sierra-leone/premier-league|19:15|2027-01-02|Sierra Leone Premier League
 Qadisiya Khubar|54|Al Khaleej Club|17|saudi-arabia/saudi-professional-league|19:30|2027-01-02|Saudi Arabia Professional League
-Bahrain Club|65|Qalali|13|bahrain/division-2|19:30|2027-01-02|Bahrain 2nd Division
-Audace Cerignola|44|Cosenza Calcio|33|italy/serie-c-group-c|19:30|2027-01-02|Italy Serie C
-Monopoli|47|Team Altamura|23|italy/serie-c-group-c|19:30|2027-01-02|Italy Serie C
+Bahrain Club|65|Qalali|13|bahrain/division-1|19:30|2027-01-02|Bahrain 2nd Division
 CG Tarragona|51|Rayo Majadahonda|23|spain/primera-rfef-group-2|19:30|2027-01-02|Spain Primera División RFEF
-Al Ittihad Al Misrati|46|Al Majd Tripoli|30|libya/premier-league|19:30|2027-01-02|Libya Premier League
-Roma|55|Frosinone|19|italy/serie-a|20:00|2027-01-02|Italy Serie A
-AEL Limassol|40|Nea Salamina|29|cyprus/cyprus-league|20:00|2027-01-02|Cyprus First Division
-Ittihad Khémisset|52|JS Massira|18|morocco/botola-2|20:00|2027-01-02|Morocco Botola 2
-Real Sociedad|47|Osasuna|25|spain/laliga|20:30|2027-01-02|Spain La Liga
-Real Valladolid|44|Burgos CF|37|spain/laliga2|20:30|2027-01-02|Spain Segunda Division
-Beitar Jerusalem|41|Maccabi Petah Tikva|26|israel/ligat-ha-al|20:30|2027-01-02|Israel Premier League
-Deportivo Fabril|42|Pontevedra|36|spain/primera-rfef-group-1|20:45|2027-01-02|Spain Primera División RFEF
-UD Logrones|46|Unionistas CF|31|spain/primera-rfef-group-1|20:45|2027-01-02|Spain Primera División RFEF
-Dunkerque|41|US Boulogne|26|france/ligue-2|21:00|2027-01-02|France Ligue 2
-Red Star|44|Rodez|30|france/ligue-2|21:00|2027-01-02|France Ligue 2
-Montpellier|50|Guingamp|22|france/ligue-2|21:00|2027-01-02|France Ligue 2
-Glentoran Belfast|52|Cliftonville Belfast|21|northern-ireland/nifl-premiership|21:00|2027-01-02|Northern Ireland NIFL Premiership
-Ramat HaSharon|43|Ironi Kiryat Malakhi|21|israel/liga-alef-south|21:00|2027-01-02|Israel Liga Alef South
-Hapoel Mahane Yehuda|40|Tzeirei Tira|26|israel/liga-alef-south|21:00|2027-01-02|Israel Liga Alef South
-Gremio U20|42|Araucária U20|31|brazil/copa-sao-paulo-de-juniores|21:00|2027-01-02|Brazil Copa Sao Paulo de Juniores
-Namungo|43|Singida Black Stars|32|tanzania/ligi-kuu-bara|21:00|2027-01-02|Tanzania Ligi Kuu Bara
-Saint George's Colts|55|YMSC|19|bermuda/premier-division|22:00|2027-01-02|Bermuda Premier Division
-Sport Recife|45|Decisão PE|18|brazil/pernambucano|22:30|2027-01-02|Brazil Campeonato Pernambucano
-Milan|57|Monza|16|italy/serie-a|22:45|2027-01-02|Italy Serie A
-Barcelona|69|Espanyol|9|spain/laliga|23:00|2027-01-02|Spain La Liga
-Toulouse|52|Angers|21|france/ligue-1|23:00|2027-01-02|France Ligue 1
-Monaco|49|Nice|23|france/ligue-1|23:00|2027-01-02|France Ligue 1
-Lorient|40|Auxerre|19|france/ligue-1|23:00|2027-01-02|France Ligue 1
-Rennes|40|Troyes|33|france/ligue-1|23:00|2027-01-02|France Ligue 1
-Alcorcón|41|Hércules CF|21|spain/primera-rfef-group-2|23:00|2027-01-02|Spain Primera División RFEF
-Sporting CP|47|Santa Clara|18|portugal/liga-portugal|23:30|2027-01-02|Portugal Liga Portugal
+Gremio U20|42|Araucária U20|31|brazil/copa-sao-paulo-de-futebol-junior|21:00|2027-01-02|Brazil Copa Sao Paulo de Juniores
+Saint George's Colts|55|YMSC|19|bermuda/premier-league|22:00|2027-01-02|Bermuda Premier Division
