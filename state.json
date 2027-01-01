@@ -444,8 +444,12 @@
    "score": "1-1"
   },
   "KOpL903t": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798788605099,
+   "why": "Condition 1 failed 6(2) - 3(1)",
+   "decidedAt": 1798789772970,
+   "score": "0-0"
   },
   "A7hKFJ25": {
    "status": "pending",
