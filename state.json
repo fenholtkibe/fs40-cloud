@@ -478,9 +478,12 @@
    "score": "0-0"
   },
   "YiSGNyde": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798795809019
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798795809019,
+   "why": "Condition 1 failed 6(1) - 8(5)",
+   "decidedAt": 1798796924721,
+   "score": "0-3"
   },
   "CSKPZXy8": {
    "status": "pending",
