@@ -635,9 +635,12 @@
    "score": "1-0"
   },
   "MJTsmjRN": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798817415180
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798817415180,
+   "why": "Condition 1 failed 6(3) - 7(3)",
+   "decidedAt": 1798818755007,
+   "score": "0-2"
   },
   "OUWw2eLN": {
    "status": "done",
