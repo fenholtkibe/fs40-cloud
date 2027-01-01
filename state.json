@@ -630,9 +630,12 @@
    "score": "1-1"
   },
   "6iVJXwPk": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798801211233
+   "status": "done",
+   "result": "c1_formfail",
+   "firstPoll": 1798801211233,
+   "why": "passed C1, form failed (Nof Hagalil DWWWW, Ironi Nesher WLLWD) 2(2) - 0(0)",
+   "decidedAt": 1798802264133,
+   "score": "0-0"
   },
   "bRogZj0f": {
    "status": "pending",
