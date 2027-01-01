@@ -709,9 +709,12 @@
    "score": "3-0"
   },
   "lMVFbuEt": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798822809790
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798822809790,
+   "why": "Condition 1 failed 6(1) - 1(1)",
+   "decidedAt": 1798823917759,
+   "score": "0-1"
   },
   "v9ZF2mB4": {
    "status": "pending",
