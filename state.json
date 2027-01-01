@@ -681,9 +681,12 @@
    "score": "0-0"
   },
   "rg8znlAb": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798821003729
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798821003729,
+   "why": "Condition 1 failed 5(1) - 4(3)",
+   "decidedAt": 1798822211654,
+   "score": "0-1"
   },
   "xWFdZrAc": {
    "status": "pending",
