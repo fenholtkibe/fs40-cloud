@@ -708,9 +708,12 @@
    "score": "1-0"
   },
   "rmLWXQbK": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798815612239
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798815612239,
+   "why": "Condition 1 failed 5(4) - 11(3)",
+   "decidedAt": 1798816711019,
+   "score": "3-0"
   },
   "0MluSbBa": {
    "status": "done",
