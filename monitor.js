@@ -61,7 +61,7 @@ async function get(url, headers = HDR) {
 }
 const recs = t => t.split('~').map(r => { const o = {}; for (const p of r.split('¬')) { const i = p.indexOf('÷'); if (i > 0) { const k = p.slice(0, i); if (!(k in o)) o[k] = p.slice(i + 1); } } o._raw = r; return o; });
 
-async function status(id) { const o = recs(await get(FEED + 'dc_1_' + id))[0] || {}; return { type: o.DA, stage: o.DB }; }
+async function status(id) { const o = recs(await get(FEED + 'dc_1_' + id))[0] || {}; return { type: o.DA, stage: o.DB, tabs: o.DX }; }
 async function stats(id) {
   const t = await get(FEED + 'df_st_1_' + id);
   const secs = {}; let cur = null;
@@ -70,7 +70,14 @@ async function stats(id) {
   if (!s || !s['34'] || !s['13']) return null;
   const n = v => (v === undefined || v === '' || isNaN(+v)) ? null : +v;
   const o = { hs: n(s['34'][0]), as: n(s['34'][1]), ht: n(s['13'][0]), at: n(s['13'][1]) };
-  return Object.values(o).some(v => v === null) ? null : o;
+  if (Object.values(o).some(v => v === null)) return null;
+  // placeholder check: Flashscore fills uncovered matches with all zeros (possession 50-50, no Statistics tab)
+  if (o.hs === 0 && o.as === 0 && o.ht === 0 && o.at === 0) {
+    const even = s['12'] && /^50/.test(s['12'][0] || '') && /^50/.test(s['12'][1] || '');
+    let noTab = false; try { const tb = (await status(id)).tabs; noTab = !!tb && !/(^|,)ST(,|$)/.test(tb); } catch (e) {}
+    if (even || noTab) return null;
+  }
+  return o;
 }
 async function incidents(id) {
   const t = await get(FEED + 'df_sui_1_' + id);
