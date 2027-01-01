@@ -1,0 +1,96 @@
+== dc_1_ HTTP 200 len 237
+{"DA":"2","DZ":"2","DB":"38","DD":"1798795213","AW":"1","DC":"1798792200","DS":"0","DE":"0","DF":"0","DG":"0","DH":"0","DI":"-1","DL":"1","DM":"","DX":"LI,HH,LT,TA,TV,HIO","DEI":"https://static.flashscore.com/res/image/data/0Q07fyXg-SQuVanoL-8ElkFgPc.png","DV":"1","DT":"","A1":"815c2f7ad5009d9c2bc4d8d1a19575e3"}
+== df_st_1_ HTTP 200 len 688
+-- Match
+Match | 12 Ball possession: 50% - 50%
+Match | 34 Total shots: 0 - 0
+Match | 13 Shots on target: 0 - 0
+Match | 16 Corner kicks: 0 - 0
+Match | 34 Total shots: 0 - 0
+Match | 13 Shots on target: 0 - 0
+Match | 14 Shots off target: 0 - 0
+Match | 16 Corner kicks: 0 - 0
+-- 1st Half
+1st Half | 12 Ball possession: 50% - 50%
+1st Half | 34 Total shots: 0 - 0
+1st Half | 13 Shots on target: 0 - 0
+1st Half | 16 Corner kicks: 0 - 0
+1st Half | 34 Total shots: 0 - 0
+1st Half | 13 Shots on target: 0 - 0
+1st Half | 14 Shots off target: 0 - 0
+1st Half | 16 Corner kicks: 0 - 0
+== df_sui_1_ HTTP 200 len 583
+-- 1st Half 0-0
+31'' Yellow Card Ganto M.
+36'' Substitution - Out Ganto M.
+40'' Yellow Card Hossain Sayem S.
+== df_hh_1_ HTTP 200 len 29789
+-- Overall
+  Last matches: Fakirerpool YMC
+    2026-12-26 *Fakirerpool YMC v Brothers U. 2-0 w
+    2026-12-22 Fakirerpool YMC v *Chattogram 0-2 l
+    2026-12-18 Arambagh v Fakirerpool YMC 1-1 d
+    2026-12-12 Fakirerpool YMC v *Abahani Limited 2-5 l
+    2026-12-08 Fakirerpool YMC v *Rahmatgonj MFS 1-2 l
+    2026-12-05 PWD Sports Club v Fakirerpool YMC 0-0 d
+    2026-11-24 *Abahani Limited v Fakirerpool YMC 2-0 l
+    2026-10-23 Fakirerpool YMC v *Rahmatgonj MFS 2-3 l
+    2026-10-13 *Brothers U. v Fakirerpool YMC 4-1 l
+    2026-10-10 *Bangladesh Police v Fakirerpool YMC 8-0 l
+    2026-10-02 Fakirerpool YMC v *Mohammedan 0-1 l
+    2026-09-22 Fortis v Fakirerpool YMC 1-1 d
+    2026-09-18 *Fakirerpool YMC v Dhaka Wanderers 2-1 w
+    2026-05-23 *Bashundara Kings v Fakirerpool YMC 4-1 l
+    2026-05-15 Fakirerpool YMC v *PWD Sports Club 0-1 l
+    2026-05-08 Fakirerpool YMC v *Fortis 1-7 l
+    2026-05-01 *Abahani Limited v Fakirerpool YMC 2-0 l
+    2026-04-28 Fakirerpool YMC v Rahmatgonj MFS 0-0 d
+    2026-04-25 Fakirerpool YMC v *Bangladesh Police 1-3 l
+    2026-04-17 *Mohammedan v Fakirerpool YMC 3-0 l
+    2026-04-14 Fakirerpool YMC v *Brothers U. 0-1 l
+    2026-04-10 Fakirerpool YMC v *Brothers U. 0-2 l
+    2026-03-13 *Rahmatgonj MFS v Fakirerpool YMC 3-0 l
+    2026-03-06 Arambagh v Fakirerpool YMC 1-1 d
+    2026-01-03 Fakirerpool YMC v Bashundara Kings 3-3 d
+    2025-12-27 PWD Sports Club v *Fakirerpool YMC 1-2 w
+    2025-12-20 *Fortis v Fakirerpool YMC 3-0 l
+    2025-12-13 Fakirerpool YMC v *Abahani Limited 0-5 l
+    2025-12-09 Fakirerpool YMC v *PWD Sports Club 0-2 l
+    2025-12-06 Bangladesh Police v Fakirerpool YMC 1-1 d
+    2025-11-29 *Fakirerpool YMC v Mohammedan 2-0 w
+    2025-11-24 *Brothers U. v Fakirerpool YMC 2-0 l
+    2025-10-24 *Abahani Limited v Fakirerpool YMC 4-2 l
+    2025-10-19 Fakirerpool YMC v *Rahmatgonj MFS 0-2 l
+    2025-09-26 Fakirerpool YMC v Arambagh 1-1 d
+    2025-05-27 Fakirerpool YMC v *Mohammedan 1-6 l
+    2025-05-23 Dhaka Wanderers v *Fakirerpool YMC 1-2 w
+    2025-05-20 Fakirerpool YMC v *Bashundara Kings 2-7 l
+    2025-05-16 Fakirerpool YMC v *Brothers U. 1-4 l
+    2025-05-10 Rahmatgonj MFS v *Fakirerpool YMC 1-2 w
+    2025-05-03 *Fakirerpool YMC v Chittagong Abahani 3-2 w
+    2025-04-25 Fortis v Fakirerpool YMC 1-1 d
+    2025-04-11 Fakirerpool YMC v *Bangladesh Police 0-3 l
+    2025-02-22 *Abahani Limited v Fakirerpool YMC 6-1 l
+    2025-01-31 *Mohammedan v Fakirerpool YMC 5-2 l
+    2025-01-24 Mohammedan v *Fakirerpool YMC 0-1 w
+    2025-01-21 Fakirerpool YMC v *Abahani Limited 0-3 l
+    2025-01-17 *Fakirerpool YMC v Dhaka Wanderers 4-1 w
+    2025-01-10 *Bashundara Kings v Fakirerpool YMC 4-1 l
+    2025-01-07 Chittagong Abahani v Fakirerpool YMC 2-2 d
+  Last matches: Chattogram
+    2026-12-25 *Mohammedan v Chattogram 2-0 l
+    2026-12-22 Fakirerpool YMC v *Chattogram 0-2 w
+    2026-12-18 Chattogram v *Rahmatgonj MFS 0-2 l
+    2026-12-11 Dhaka Wanderers v *Chattogram 1-4 w
+    2026-12-08 Chattogram v *Fortis 1-3 l
+    2026-11-28 Chattogram v *Brothers U. 1-3 l
+    2026-11-24 *Chattogram v Brothers U. 1-0 w
+    2026-10-24 *Bashundara Kings v Chattogram 4-2 l
+    2026-10-17 *Abahani Limited v Chattogram 3-1 l
+    2026-10-13 Rahmatgonj MFS v *Chattogram 1-3 w
+    2026-10-09 *City Club v Chattogram 2-1 l
+    2026-10-02 Chattogram v *Bangladesh Police 0-3 l
+    2026-09-25 Abahani Limited v Chattogram 1-1 d
+    2026-09-18 *Fortis v Chattogram 6-0 l
+  Head-to-head matches
+    2026-12-22 Fakirerpool YMC v *Chattogram 0-2 
