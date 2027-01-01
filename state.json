@@ -457,9 +457,13 @@
    "firstPoll": 1798794001909
   },
   "IazDHuYh": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798794001909
+   "status": "done",
+   "result": "alert",
+   "firstPoll": 1798794001909,
+   "why": "qualified",
+   "decidedAt": 1798795228531,
+   "score": "0-0",
+   "alertPending": true
   },
   "jofzCy2U": {
    "status": "done",
