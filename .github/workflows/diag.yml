@@ -1,0 +1,19 @@
+name: FS40 one-off diagnostic
+on:
+  push:
+    branches: [main]
+    paths: ['diag/diag.js']
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: node diag/diag.js IazDHuYh
+      - run: |
+          git config user.name fs40-bot && git config user.email fs40-bot@users.noreply.github.com
+          git add diag/result.txt && git commit -qm "diag result" && for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 3; done
