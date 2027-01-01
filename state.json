@@ -546,8 +546,12 @@
    "firstPoll": 1798812014382
   },
   "CMorptam": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798813813843,
+   "why": "Condition 1 failed 5(2) - 7(3)",
+   "decidedAt": 1798814861230,
+   "score": "1-1"
   },
   "GtTpAN6D": {
    "status": "pending",
