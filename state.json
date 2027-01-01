@@ -668,9 +668,11 @@
    "decidedAt": 1798817417685
   },
   "pxTABuIj": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798817415180
+   "status": "done",
+   "result": "missed",
+   "firstPoll": 1798817415180,
+   "why": "missed the half-time window",
+   "decidedAt": 1798823739585
   },
   "hhXxSuNq": {
    "status": "done",
@@ -708,7 +710,8 @@
   },
   "lMVFbuEt": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798822809790
   },
   "v9ZF2mB4": {
    "status": "pending",
