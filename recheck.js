@@ -72,11 +72,12 @@ async function htStats(id) {
   for (const m of list) {
     const L = `${m.ko} ${m.home} v ${m.away} (higher: ${m.hiTeam} ${m.hiPct}%)`;
     try {
+      const sx = await status(m.id); const raw = (recs(await get(FEED + 'dc_1_' + m.id))[0] || {}); const L2 = ` [status ${sx.type}/${sx.stage}]`;
       const inc = await incidents(m.id);
       const st = await htStats(m.id);
       const s = st ? ` | HT shots ${m.home} ${st.hs}(${st.ht}) - ${st.as}(${st.at}) ${m.away}` : '';
       if (inc.red) { out.push(`RED CARD 1H | ${L} | HT ${inc.score}${s}`); continue; }
-      if (!st) { out.push(`NO 1H STATS | ${L} | HT ${inc.score}`); continue; }
+      if (!st) { out.push(`NO 1H STATS | ${L}${L2} | HT ${inc.score}`); continue; }
       const hiS = m.hi === 'home' ? st.hs : st.as, hiT = m.hi === 'home' ? st.ht : st.at, loS = m.hi === 'home' ? st.as : st.hs, loT = m.hi === 'home' ? st.at : st.ht;
       if (!(hiS < 5 && hiT < 3 && loS < 4 && loT < 2 && loS <= hiS)) { out.push(`FAILED C1 | ${L} | HT ${inc.score}${s}`); continue; }
       let f = null; try { f = await form(m); } catch (e) {}
