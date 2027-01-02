@@ -1206,9 +1206,12 @@
    "firstPoll": 1798900209701
   },
   "dxYRPmfd": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798900209701
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798900209701,
+   "why": "Condition 1 failed 7(0) - 8(4)",
+   "decidedAt": 1798901217986,
+   "score": "0-0"
   },
   "YoPlXV1M": {
    "status": "pending",
