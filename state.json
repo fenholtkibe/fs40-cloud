@@ -873,12 +873,17 @@
    "score": "1-1"
   },
   "nqfdkg1B": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "nostats",
+   "firstPoll": 1798885801555,
+   "why": "HT stats not readable",
+   "decidedAt": 1798886830448,
+   "score": "2-0"
   },
   "hxqT7vYh": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798885801555
   },
   "Knk5Z834": {
    "status": "pending",
