@@ -1765,9 +1765,12 @@
    "decidedAt": 1798903831959
   },
   "EDSJYx0L": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798903815271
+   "status": "done",
+   "result": "nostats",
+   "firstPoll": 1798903815271,
+   "why": "HT stats not readable",
+   "decidedAt": 1798905439528,
+   "score": "1-0"
   },
   "rBRdRfhe": {
    "status": "done",
