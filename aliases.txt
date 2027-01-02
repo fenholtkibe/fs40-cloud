@@ -26,3 +26,5 @@ Al Swehly SC=Asswehly
 Al Afriqi Derna SC=Al Afreeki
 Qadisiya Khubar=Al Qadsiah
 CG Tarragona=Gimnastic
+Ben Guerir=Chabab Benguerir
+Chabab Khénifra=Chabab Atlas Khenifra
