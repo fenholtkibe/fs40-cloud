@@ -942,9 +942,12 @@
    "firstPoll": 1798894806768
   },
   "MoQbbS0l": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798894806768
+   "status": "done",
+   "result": "nostats",
+   "firstPoll": 1798894806768,
+   "why": "HT stats not readable",
+   "decidedAt": 1798896012127,
+   "score": "0-0"
   },
   "CMHpikG8": {
    "status": "pending",
@@ -977,11 +980,13 @@
   },
   "bHGRe6bJ": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798896006047
   },
   "C0IJcST6": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798896006047
   },
   "SjeB3IHP": {
    "status": "pending",
@@ -1657,7 +1662,8 @@
   },
   "vmKBalaf": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798896006047
   },
   "W6f1KJI0": {
    "status": "pending",
