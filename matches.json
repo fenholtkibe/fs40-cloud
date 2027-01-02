@@ -8131,6 +8131,25 @@
    "ko": "19:15",
    "date": "2027-01-03",
    "koTs": 1798992900000
+  },
+  "WjndDYiS": {
+   "id": "WjndDYiS",
+   "href": "/match/football/central-fc-vurQNrno/point-fortin-C0IMEmDd/",
+   "home": "Central FC",
+   "away": "Point Fortin",
+   "homeId": "vurQNrno",
+   "awayId": "C0IMEmDd",
+   "homeSlug": "central-fc",
+   "awaySlug": "point-fortin",
+   "hi": "home",
+   "hiTeam": "Central FC",
+   "hiPct": 70,
+   "lo": "Point Fortin",
+   "loPct": 17,
+   "league": "Trinidad and Tobago TT Pro League",
+   "ko": "02:00",
+   "date": "2027-01-03",
+   "koTs": 1798930800000
   }
  }
 }
