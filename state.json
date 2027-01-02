@@ -1214,14 +1214,20 @@
    "score": "0-0"
   },
   "YoPlXV1M": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798900209701
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798900209701,
+   "why": "Condition 1 failed 1(0) - 5(4)",
+   "decidedAt": 1798901241510,
+   "score": "0-0"
   },
   "0YQtZiX9": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798900209701
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798900209701,
+   "why": "Condition 1 failed 12(4) - 2(0)",
+   "decidedAt": 1798901247208,
+   "score": "1-0"
   },
   "h8NYzE2c": {
    "status": "pending",
