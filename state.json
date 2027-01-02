@@ -1044,9 +1044,12 @@
    "score": "0-0"
   },
   "Eqqbs785": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798896600927
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798896600927,
+   "why": "Condition 1 failed 4(3) - 3(2)",
+   "decidedAt": 1798897873555,
+   "score": "1-0"
   },
   "O8JB1n4j": {
    "status": "pending",
