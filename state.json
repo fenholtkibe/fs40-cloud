@@ -889,9 +889,12 @@
    "score": "0-1"
   },
   "Knk5Z834": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798889414258
+   "status": "done",
+   "result": "nostats",
+   "firstPoll": 1798889414258,
+   "why": "HT stats not readable",
+   "decidedAt": 1798890690428,
+   "score": "1-0"
   },
   "4UFKR9Pq": {
    "status": "pending",
