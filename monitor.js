@@ -221,12 +221,18 @@ async function round() {
       if (now > m.koTs + 4 * 3600000) { decide(m.id, 'notplayed', 'no half time seen within 4h'); changed = true; continue; }
       const s = await status(m.id);
       if (s.stage === '38') { await htCheck(m); changed = true; log(m.home, 'v', m.away, '->', S.matches[m.id].result); }
-      else if (s.type === '3' || (s.type === '2' && s.stage && s.stage !== '12')) {
+      else if (s.type === '3' || (s.type === '2' && s.stage === '13')) {
+        // missed only when Flashscore clearly shows 2nd Half (13) or Finished (type 3); any other live label = keep checking
         const late = (S.matches[m.id].firstPoll || now) > m.koTs + 50 * 60000;
-        decide(m.id, 'missed', late ? 'monitor started late' : 'missed the half-time window'); changed = true;
+        decide(m.id, 'missed', (late ? 'monitor started late' : 'missed the half-time window') + ` (status ${s.type}/${s.stage || '-'})`); changed = true;
         if (late) S.lateMissed = (S.lateMissed || []).concat(`${m.home} v ${m.away}`);
       } else if (s.type === '1' && /^(4|5|9|10|11|36|37|54)$/.test(s.stage || '')) { decide(m.id, 'notplayed', 'postponed/cancelled'); changed = true; }
-      else if (!S.matches[m.id].firstPoll) S.matches[m.id].firstPoll = now;
+      else {
+        if (!S.matches[m.id].firstPoll) S.matches[m.id].firstPoll = now;
+        // record every Flashscore status seen, so unusual labels can be checked later
+        const code = `${s.type || '-'}/${s.stage || '-'}`; const seen = S.matches[m.id].seen || (S.matches[m.id].seen = []);
+        if (!seen.includes(code)) { seen.push(code); changed = true; }
+      }
     } catch (e) { failed++; log('err', m.home, e.message.slice(0, 100)); }
   }
   failRounds = tried && failed === tried ? failRounds + 1 : 0;
