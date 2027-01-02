@@ -2217,12 +2217,15 @@
    ]
   },
   "AVSLQXP8": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "c1_fail",
    "firstPoll": 1798914613631,
    "seen": [
     "2/12"
-   ]
+   ],
+   "why": "Condition 1 failed 8(3) - 10(3)",
+   "decidedAt": 1798915606121,
+   "score": "0-0"
   },
   "MTUFuZ8E": {
    "status": "done",
