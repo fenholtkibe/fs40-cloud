@@ -2360,12 +2360,15 @@
    "decidedAt": 1798909209498
   },
   "2yUPXct3": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "red",
    "firstPoll": 1798909207766,
    "seen": [
     "2/12"
-   ]
+   ],
+   "why": "red card",
+   "decidedAt": 1798910451261,
+   "score": "0-0"
   },
   "EHr9i5g4": {
    "status": "pending",
