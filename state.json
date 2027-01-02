@@ -1270,20 +1270,24 @@
    "score": "3-0"
   },
   "rTEOzfnI": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "notplayed",
    "firstPoll": 1798900209701,
    "seen": [
     "1/1"
-   ]
+   ],
+   "why": "no half time seen within 4h",
+   "decidedAt": 1798912803090
   },
   "jLdHxGH5": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "notplayed",
    "firstPoll": 1798900209701,
    "seen": [
     "1/1"
-   ]
+   ],
+   "why": "no half time seen within 4h",
+   "decidedAt": 1798912803090
   },
   "48Q0wXs4": {
    "status": "pending",
@@ -2142,15 +2146,25 @@
   },
   "QkTmCcAc": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798912803090,
+   "seen": [
+    "2/12"
+   ]
   },
   "hEfVtVb5": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798912803090,
+   "seen": [
+    "2/12"
+   ]
   },
   "OxohAsQF": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "missed",
+   "why": "missed the half-time window (status 3/4)",
+   "decidedAt": 1798912804125
   },
   "hYIntynD": {
    "status": "pending",
