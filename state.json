@@ -833,9 +833,12 @@
    "score": "0-1"
   },
   "vgsy6I25": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798875006016
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798875006016,
+   "why": "Condition 1 failed 4(1) - 8(5)",
+   "decidedAt": 1798876071086,
+   "score": "0-0"
   },
   "hpT2JOy3": {
    "status": "pending",
