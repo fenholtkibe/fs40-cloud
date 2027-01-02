@@ -849,9 +849,12 @@
    "score": "2-0"
   },
   "tAZqWvmn": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798880401022
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798880401022,
+   "why": "Condition 1 failed 6(2) - 6(1)",
+   "decidedAt": 1798881601731,
+   "score": "0-0"
   },
   "ENXiUIHb": {
    "status": "done",
