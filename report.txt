@@ -1,46 +1,143 @@
-LOAD REPORT 2027-01-01T18:21:21.323Z
-Added: 22
+LOAD REPORT 2027-01-02T17:40:25.673Z
+Added: 97
 
-Loaded (22):
-14:00 Life FC v Moi Kompong Dewa
-14:00 NagaWorld v Tiffy Army
-15:50 Al Thaid v Al Urooba
-15:55 United FC v Al Ain
-16:00 MUZA v Nchanga Rangers
-16:30 Al Madina v Asswehly
-17:30 Aberystwyth v Carmarthen Town
-18:00 Dulwich Hamlet v Leatherhead
-18:00 Chatham v Dartford
-18:00 Carshalton v Three Bridges
-18:00 Burgess Hill v Whitehawk
-18:00 Aveley v Stanway
-18:00 Whyteleafe v Ramsgate
-18:00 Welling v Cray Wanderers
-18:00 St. Albans v Cheshunt
-18:00 Maldon & Tiptree v Brentwood
-18:00 Enfield Town v Wingate & Finchley
-18:00 Eastbourne Boro v Lewes
-19:00 Military Union v Al Afreeki
-19:30 Al Qadsiah v Al Khaleej
-19:30 Gimnastic v Rayo Majadahonda
-22:00 St. Georges Colts v YMSC
-Not found (7):
-Nam Dinh FC v Phú Thọ (Vietnam National Cup)
-Athletic Club U20 v América SP U20 (Brazil Copa Sao Paulo de Juniores)
-Shabab Riyadh v Al Dir'iya (Saudi Arabia Professional League)
-Issa Town v Ittihad Al Reef (Bahrain 2nd Division)
-Ittihad (BHR) v Budaiya (Bahrain 2nd Division)
-Bahrain Club v Qalali (Bahrain 2nd Division)
-Gremio U20 v Araucária U20 (Brazil Copa Sao Paulo de Juniores)
-Mismatched pairing (not loaded) (0):
--
+Loaded (97):
+01:00 San Juan Jabloteh v La Horquetta
+09:00 Melbourne Victory v Perth Glory
+12:00 Yadanarbon v Chinland
+12:30 Myawady v Thitsar Arman
+13:00 AS Roma U20 v Cagliari U20
+16:00 Sreenidi Deccan v Samaleswari SC
+13:45 Guarnizo v CD Barquereno
+14:00 FC Cartagena SAD v Huesca
+14:00 Torremolinos v UD Ibiza
+14:00 Bollullos v Atl. Onubense
+14:00 Sevilla FC C v Betis C
+14:00 Cadiz CF B v Tomares UD
+14:00 CD Utrera v Dos Hermanas
+14:00 Almeria B v Malaga Juniors
+14:00 Granada CF B v CD Alhaurino
+14:00 Malaga B v UD San Pedro
+14:00 Arenas Armilla v Atletico de Marbella
+14:00 Svay Rieng v Dangkor
+14:00 Visakha v Boeung Ket
+14:00 Angkor Tiger v Kirivong Sok Sen Chey
+14:30 Inter v Sassuolo
+14:30 Lumezzane v Ospitaletto
+14:30 Churriana de la Vega v Torre del Mar
+15:00 Rangers v Celtic
+15:15 DPMM v Penang
+15:30 Big Bullets v Ekhaya
+15:30 Chitipa United v Dedza Dynamos
+15:30 Mitundu Baptist v Creck Sporting
+15:50 Al Jazira Hamra v Al Fujairah
+15:55 Bani Yas v Al Sharjah
+15:55 Khorfakkan v Ittihad Kalba
+15:55 Al Arabi v Palm City
+16:00 Cordoba v Andorra
+16:00 Kuala Lumpur City v Negeri Sembilan
+16:00 JS Omrane v Zarzis
+16:00 Hammam-Lif v Hamam-Sousse
+16:00 Hadiya Hossana v Gamo Chencha
+16:30 Inter U23 v Catania
+16:30 Arzignano v Lecco
+16:30 Gubbio v Guidonia
+16:30 AlbinoLeffe v Giana Erminio
+16:30 Dolomiti Bellunesi v Folgore Caratese
+16:30 Al Ahly Tripoli v Olympic Azzaweya
+17:00 Udinese v Atalanta
+17:00 Como v Lecce
+17:00 Le Mans v Lyon
+17:00 Atletico CP v Os Belenenses
+17:00 MK Etancheite v AS Vita Club
+17:30 Victoria United v Dynamo Douala
+17:30 Mberi Sportif v Missile
+17:30 Bitam v Stade Mandji
+18:00 Sao Joao Ver v Pacos Ferreira
+18:00 Ponferradina v Arenas Getxo
+18:00 Real Aviles v Cacereno
+18:00 Algeciras v Zaragoza
+18:00 Teruel v Antequera
+18:00 Atletico Mineros v Vimenor
+18:00 Asante Kotoko v Holy Stars
+18:00 Aduana v Debibi
+18:00 Swedru All Blacks v Vision
+18:00 Samartex v Heart of Lions
+18:00 Berekum Chelsea v Bechem United
+18:00 Ashanti v Dreams
+18:00 Young Apostles v Port City
+18:00 Canon Yaounde v Bamenda
+18:00 Sara Sport v Semassi
+18:00 Etoile Filante v Binah
+18:15 Real Madrid v Getafe
+18:30 Moreirense v Academico Viseu
+19:00 Hatta v Shabab Al Ahli Dubai
+19:00 Al Wahda v Al Jazira
+19:00 UD Samano v Escobedo
+19:00 Marbelli v Mancha
+19:00 Maghreb Fez v Union Touarga
+19:00 Foot Elite v Djoliba
+19:15 Lille v Strasbourg
+19:15 Paris FC v Le Havre
+19:15 Kallon v Wusum Stars
+19:30 Manchester City v Tottenham
+19:30 Ravenna v Reggiana
+19:30 Treviso v Trento
+20:00 Parma v Napoli
+20:00 Apollon v Omonia
+20:00 Motril v Huetor Vega
+20:00 Medeama v Hearts of Oak
+20:15 CD Extremadura v UD Ourense
+20:30 Racing Santander v Ath Bilbao
+20:30 Oviedo v Castellon
+21:00 Leca v Trofense
+22:00 Devonshire Colts v PHC Zebras
+22:30 Barakaldo v AD Merida
+22:45 Bologna v Juventus
+22:45 Lens v PSG
+23:00 Mount Pleasant v Arnett Gardens
+23:00 Chapelton v Humble Lions
+23:00 Icasa v Maranguape
+23:00 Retro v Academica Vitoria
+Not found (22):
+Atletico-MG U20 v Ponte Preta U20 (Brazil Copa Sao Paulo de Juniores)
+Club Sando v Cunupia FC (Trinidad and Tobago TT Pro League)
+José Bonifácio U20 v Olímpico SE U20 (Brazil Copa Sao Paulo de Juniores)
+União Mogi U20 v Barra SC U20 (Brazil Copa Sao Paulo de Juniores)
+Juventus U20 v Canaã U20 (Brazil Copa Sao Paulo de Juniores)
+Vasco U20 v Camaçariense U20 (Brazil Copa Sao Paulo de Juniores)
+Leopards de Dolisie v KFA (Republic of the Congo Ligue 1)
+Al Hala v Bouri SC (Bahrain 2nd Division)
+Alhassam v Tadamun Buri (Bahrain 2nd Division)
+Shabab Manama v Busaiteen (Bahrain 2nd Division)
+Union Brescia v Athletic Carpi (Italy Serie C)
+Cuiabá U20 v Coimbra U20 (Brazil Copa Sao Paulo de Juniores)
+EC São Bernardo U20 v Criciuma U20 (Brazil Copa Sao Paulo de Juniores)
+Avaí U20 v Noroeste U20 (Brazil Copa Sao Paulo de Juniores)
+Comercial de Tietê U20 v Macapá U20 (Brazil Copa Sao Paulo de Juniores)
+Hapoel Beer Sheva v Hapoel Petah Tikva (Israel Premier League)
+Inter Wanica v Coronie Boys (Suriname Hoofdklasse)
+Votuporanguense U20 v Paulistano MT U20 (Brazil Copa Sao Paulo de Juniores)
+Botafogo SP U20 v Coritiba U20 (Brazil Copa Sao Paulo de Juniores)
+Grêmio Prudente U20 v Rio Branco ES U20 (Brazil Copa Sao Paulo de Juniores)
+Ituano U20 v Nautico U20 (Brazil Copa Sao Paulo de Juniores)
+América RN U20 v Sertãozinho U20 (Brazil Copa Sao Paulo de Juniores)
+Mismatched pairing (not loaded) (5):
+Defence Force v Caledonia AIA 00:00 -> Flashscore has QPCC v Morvant Caledonia Utd 00:00
+Police FC (T&T) v Point Fortin Civic 02:00 -> Flashscore has Central FC v Point Fortin 02:00
+Dubba Al Husun v Al Hamriyah 15:55 -> Flashscore has Al Jazira Hamra v Al Fujairah 15:50
+Ben Guerir v Chabab Khénifra 17:30 -> Flashscore has Chabab Atlas Khenifra v Chabab Benguerir 17:30
+Old Edwardians v Lamboi 19:15 -> Flashscore has Old Edwardians v Bullom Stars 19:15
 Outside 40-85% (0):
 -
 Equal % (0):
 -
 Finished / >60 min past kickoff (0):
 -
-Kickoff time differs (Flashscore used) (0):
--
-Already loaded (0):
--
+Kickoff time differs (Flashscore used) (4):
+San Juan Jabloteh v La Horquetta: list 00:00, Flashscore 01:00
+Sreenidi Deccan v Samaleswari SC: list 13:30, Flashscore 16:00
+Hatta v Shabab Al Ahli Dubai: list 18:45, Flashscore 19:00
+Al Wahda v Al Jazira: list 18:45, Flashscore 19:00
+Already loaded (1):
+St. Georges Colts v YMSC
