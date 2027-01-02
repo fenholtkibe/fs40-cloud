@@ -949,9 +949,12 @@
    "firstPoll": 1798894806768
   },
   "G0XFmx4F": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798894806768
+   "status": "done",
+   "result": "nostats",
+   "firstPoll": 1798894806768,
+   "why": "HT stats not readable",
+   "decidedAt": 1798895950497,
+   "score": "0-0"
   },
   "YaMgtfdk": {
    "status": "done",
