@@ -1288,9 +1288,12 @@
    "firstPoll": 1798902001811
   },
   "rHSe7gzh": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798898409918
+   "status": "done",
+   "result": "nostats",
+   "firstPoll": 1798898409918,
+   "why": "HT stats not readable",
+   "decidedAt": 1798903258173,
+   "score": "0-0"
   },
   "MRTB3BZG": {
    "status": "done",
