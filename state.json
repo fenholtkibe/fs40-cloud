@@ -865,8 +865,12 @@
    "score": "0-1"
   },
   "65QOLFQ7": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798882205335,
+   "why": "Condition 1 failed 10(3) - 7(2)",
+   "decidedAt": 1798883287587,
+   "score": "1-1"
   },
   "nqfdkg1B": {
    "status": "pending",
