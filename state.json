@@ -2399,12 +2399,14 @@
    "score": "0-0"
   },
   "zN9aBLge": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "missed",
    "firstPoll": 1798907413400,
    "seen": [
     "1/1"
-   ]
+   ],
+   "why": "missed the half-time window (status 3/3)",
+   "decidedAt": 1798914119310
   },
   "UaXVfcD5": {
    "status": "done",
