@@ -2000,12 +2000,14 @@
    "decidedAt": 1798909812394
   },
   "dxEVMPWh": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "notplayed",
    "firstPoll": 1798903815271,
    "seen": [
     "1/1"
-   ]
+   ],
+   "why": "no half time seen within 4h",
+   "decidedAt": 1798916404967
   },
   "K8j54Cgf": {
    "status": "done",
