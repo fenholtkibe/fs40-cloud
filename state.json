@@ -1147,9 +1147,12 @@
    "score": "1-0"
   },
   "Y3S7hTbn": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798898409918
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798898409918,
+   "why": "Condition 1 failed 7(6) - 3(2)",
+   "decidedAt": 1798899524635,
+   "score": "3-0"
   },
   "YR21dywK": {
    "status": "pending",
