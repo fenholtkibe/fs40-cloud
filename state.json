@@ -881,9 +881,12 @@
    "score": "2-0"
   },
   "hxqT7vYh": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798885801555
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798885801555,
+   "why": "Condition 1 failed 3(0) - 3(2)",
+   "decidedAt": 1798886975668,
+   "score": "0-1"
   },
   "Knk5Z834": {
    "status": "pending",
