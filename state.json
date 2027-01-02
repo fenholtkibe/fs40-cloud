@@ -890,7 +890,8 @@
   },
   "Knk5Z834": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798889414258
   },
   "4UFKR9Pq": {
    "status": "pending",
@@ -1601,12 +1602,17 @@
    "result": null
   },
   "fg1VA6KD": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "c1_formfail",
+   "firstPoll": 1798889414258,
+   "why": "passed C1, form failed (Moi Kompong Dewa DLDWW, Life FC DWLDD) 1(0) - 3(1)",
+   "decidedAt": 1798890521744,
+   "score": "0-1"
   },
   "IVjRAlzK": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798889414258
   },
   "vmKBalaf": {
    "status": "pending",
