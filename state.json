@@ -2112,12 +2112,14 @@
    "score": "0-0"
   },
   "SdQl44nS": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "missed",
    "firstPoll": 1798909207766,
    "seen": [
     "1/1"
-   ]
+   ],
+   "why": "missed the half-time window (status 3/3)",
+   "decidedAt": 1798917458778
   },
   "I1geoBUI": {
    "status": "done",
