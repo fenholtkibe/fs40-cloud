@@ -1270,15 +1270,18 @@
   },
   "48Q0wXs4": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798902001811
   },
   "8xLXiWdc": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798902001811
   },
   "EZNujAR9": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798902001811
   },
   "rHSe7gzh": {
    "status": "pending",
@@ -1287,7 +1290,8 @@
   },
   "MRTB3BZG": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798902001811
   },
   "KnZSyJcM": {
    "status": "pending",
@@ -1828,8 +1832,10 @@
    "firstPoll": 1798898409918
   },
   "4pUpiVPr": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "missed",
+   "why": "missed the half-time window",
+   "decidedAt": 1798902003713
   },
   "6V5xiuH0": {
    "status": "pending",
