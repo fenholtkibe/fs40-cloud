@@ -1308,12 +1308,14 @@
    "decidedAt": 1798909846918
   },
   "EZNujAR9": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "missed",
    "firstPoll": 1798902001811,
    "seen": [
     "1/1"
-   ]
+   ],
+   "why": "missed the half-time window (status 3/3)",
+   "decidedAt": 1798914421971
   },
   "rHSe7gzh": {
    "status": "done",
