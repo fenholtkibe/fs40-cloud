@@ -2116,12 +2116,15 @@
    ]
   },
   "h2vUrCbf": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "c1_fail",
    "firstPoll": 1798911014377,
    "seen": [
     "2/12"
-   ]
+   ],
+   "why": "Condition 1 failed 8(2) - 5(3)",
+   "decidedAt": 1798912045929,
+   "score": "0-0"
   },
   "UiXJ1k4T": {
    "status": "pending",
