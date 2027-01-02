@@ -1,28 +1,28 @@
-RE-CHECK 2027-01-02T16:45:39.055Z — 27 matches marked missed on 2027-01-02
-NO 1H STATS | 15:30 Iraklis Yerolakkou v M.E.A.P. Nisou (higher: M.E.A.P. Nisou 45%) | HT null
-NO 1H STATS | 16:00 Maccabi Haifa v Kiryat Shmona (higher: Maccabi Haifa 49%) | HT null
-NO 1H STATS | 16:00 Konkola v Makeni All Stars (higher: Konkola 81%) | HT 1-0
-NO 1H STATS | 16:00 Mufulira v Green Buffaloes (higher: Green Buffaloes 44%) | HT 0-1
-NO 1H STATS | 16:00 MUZA v Nchanga Rangers (higher: MUZA 53%) | HT 0-0
-NO 1H STATS | 16:30 Al Madina v Asswehly (higher: Asswehly 43%) | HT 1-0
-NO 1H STATS | 17:30 Aberystwyth v Carmarthen Town (higher: Aberystwyth 46%) | HT null
-NO 1H STATS | 18:00 Queen's Park v Ayr (higher: Ayr 45%) | HT null
-NO 1H STATS | 18:00 Morton v Livingston (higher: Livingston 57%) | HT null
-NO 1H STATS | 18:00 Stirling v Dumbarton (higher: Stirling 41%) | HT null
-NO 1H STATS | 18:00 Guiseley v Emley (higher: Guiseley 59%) | HT null
-NO 1H STATS | 18:00 Ashton Utd v Curzon Ashton (higher: Curzon Ashton 65%) | HT null
-NO 1H STATS | 18:00 Alfreton v Whitby (higher: Alfreton 63%) | HT null
-NO 1H STATS | 18:00 Buxton v Darlington (higher: Buxton 53%) | HT null
-NO 1H STATS | 18:00 Spennymoor v Worksop (higher: Worksop 53%) | HT null
-NO 1H STATS | 18:00 South Shields v Radcliffe (higher: South Shields 62%) | HT null
-NO 1H STATS | 18:00 Chesham v Dorking (higher: Dorking 58%) | HT null
-NO 1H STATS | 18:00 Stamford v Kettering (higher: Kettering 46%) | HT null
-NO 1H STATS | 18:00 Leighton Town v Real Bedford (higher: Real Bedford 62%) | HT null
-NO 1H STATS | 18:00 Bo'ness United v Linlithgow Rose (higher: Linlithgow Rose 58%) | HT null
-NO 1H STATS | 18:00 Brechin v Lochee United (higher: Brechin 44%) | HT null
-NO 1H STATS | 18:00 Cowdenbeath v Hill Of Beath (higher: Cowdenbeath 45%) | HT null
-NO 1H STATS | 18:00 Dunipace v Stirling University (higher: Stirling University 50%) | HT null
-NO 1H STATS | 18:00 Tranent v Musselburgh (higher: Tranent 43%) | HT null
-NO 1H STATS | 18:00 Largs Thistle v Beith (higher: Largs Thistle 59%) | HT null
-NO 1H STATS | 18:00 Pollok v Clydebank FC (higher: Clydebank FC 45%) | HT null
-NO 1H STATS | 18:30 Netanya v Hap. Ramat Gan (higher: Netanya 51%) | HT null
+RE-CHECK 2027-01-02T16:47:47.681Z — 27 matches marked missed on 2027-01-02
+NO 1H STATS | 15:30 Iraklis Yerolakkou v M.E.A.P. Nisou (higher: M.E.A.P. Nisou 45%) [status 3/3] | HT null
+NO 1H STATS | 16:00 Maccabi Haifa v Kiryat Shmona (higher: Maccabi Haifa 49%) [status 3/4] | HT null
+NO 1H STATS | 16:00 Konkola v Makeni All Stars (higher: Konkola 81%) [status 3/3] | HT 1-0
+NO 1H STATS | 16:00 Mufulira v Green Buffaloes (higher: Green Buffaloes 44%) [status 3/3] | HT 0-1
+NO 1H STATS | 16:00 MUZA v Nchanga Rangers (higher: MUZA 53%) [status 3/3] | HT 0-0
+NO 1H STATS | 16:30 Al Madina v Asswehly (higher: Asswehly 43%) [status 3/3] | HT 1-0
+NO 1H STATS | 17:30 Aberystwyth v Carmarthen Town (higher: Aberystwyth 46%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Queen's Park v Ayr (higher: Ayr 45%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Morton v Livingston (higher: Livingston 57%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Stirling v Dumbarton (higher: Stirling 41%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Guiseley v Emley (higher: Guiseley 59%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Ashton Utd v Curzon Ashton (higher: Curzon Ashton 65%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Alfreton v Whitby (higher: Alfreton 63%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Buxton v Darlington (higher: Buxton 53%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Spennymoor v Worksop (higher: Worksop 53%) [status 3/4] | HT null
+NO 1H STATS | 18:00 South Shields v Radcliffe (higher: South Shields 62%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Chesham v Dorking (higher: Dorking 58%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Stamford v Kettering (higher: Kettering 46%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Leighton Town v Real Bedford (higher: Real Bedford 62%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Bo'ness United v Linlithgow Rose (higher: Linlithgow Rose 58%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Brechin v Lochee United (higher: Brechin 44%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Cowdenbeath v Hill Of Beath (higher: Cowdenbeath 45%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Dunipace v Stirling University (higher: Stirling University 50%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Tranent v Musselburgh (higher: Tranent 43%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Largs Thistle v Beith (higher: Largs Thistle 59%) [status 3/4] | HT null
+NO 1H STATS | 18:00 Pollok v Clydebank FC (higher: Clydebank FC 45%) [status 3/4] | HT null
+NO 1H STATS | 18:30 Netanya v Hap. Ramat Gan (higher: Netanya 51%) [status 3/4] | HT null
