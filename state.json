@@ -1685,9 +1685,12 @@
    "score": "3-0"
   },
   "vmKBalaf": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798896006047
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798896006047,
+   "why": "Condition 1 failed 3(1) - 2(2)",
+   "decidedAt": 1798897205132,
+   "score": "0-1"
   },
   "W6f1KJI0": {
    "status": "pending",
