@@ -1371,9 +1371,12 @@
    "firstPoll": 1798903815271
   },
   "xSPMJine": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798903815271
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798903815271,
+   "why": "Condition 1 failed 1(0) - 13(9)",
+   "decidedAt": 1798904714829,
+   "score": "0-3"
   },
   "U1MELDHr": {
    "status": "pending",
@@ -1444,9 +1447,12 @@
    "firstPoll": 1798903815271
   },
   "I7r4V7vg": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798903815271
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798903815271,
+   "why": "Condition 1 failed 7(5) - 1(1)",
+   "decidedAt": 1798904721730,
+   "score": "1-1"
   },
   "fafKaA95": {
    "status": "pending",
@@ -1688,9 +1694,12 @@
    "firstPoll": 1798903815271
   },
   "40A9yTU8": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798903815271
+   "status": "done",
+   "result": "nostats",
+   "firstPoll": 1798903815271,
+   "why": "HT stats not readable",
+   "decidedAt": 1798904732849,
+   "score": "0-0"
   },
   "UF18usxe": {
    "status": "pending",
