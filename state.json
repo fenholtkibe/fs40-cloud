@@ -2158,12 +2158,15 @@
    "score": "0-1"
   },
   "hEfVtVb5": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "c1_fail",
    "firstPoll": 1798912803090,
    "seen": [
     "2/12"
-   ]
+   ],
+   "why": "Condition 1 failed 2(1) - 4(3)",
+   "decidedAt": 1798913974140,
+   "score": "1-1"
   },
   "OxohAsQF": {
    "status": "done",
