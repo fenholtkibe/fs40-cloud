@@ -1174,9 +1174,12 @@
    "score": "1-1"
   },
   "Am8tevRG": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798900209701
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798900209701,
+   "why": "Condition 1 failed 7(4) - 4(1)",
+   "decidedAt": 1798901389700,
+   "score": "2-0"
   },
   "jJBQbMRi": {
    "status": "pending",
