@@ -1504,12 +1504,14 @@
    "score": "1-2"
   },
   "YsVVb2Yp": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "missed",
    "firstPoll": 1798903815271,
    "seen": [
     "1/1"
-   ]
+   ],
+   "why": "missed the half-time window (status 3/3)",
+   "decidedAt": 1798909473909
   },
   "EgxuH1fT": {
    "status": "pending",
