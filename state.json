@@ -2201,12 +2201,15 @@
    "score": "0-0"
   },
   "vB0eNbJG": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "c1_fail",
    "firstPoll": 1798914613631,
    "seen": [
     "2/12"
-   ]
+   ],
+   "why": "Condition 1 failed 4(1) - 8(3)",
+   "decidedAt": 1798915660022,
+   "score": "0-1"
   },
   "ERHaJkIr": {
    "status": "pending",
