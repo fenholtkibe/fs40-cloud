@@ -2270,7 +2270,11 @@
   },
   "SIF94qNj": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798920007502,
+   "seen": [
+    "2/12"
+   ]
   },
   "xOiukgVg": {
    "status": "pending",
