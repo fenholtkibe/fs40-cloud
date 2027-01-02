@@ -2108,12 +2108,15 @@
    ]
   },
   "I1geoBUI": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "c1_fail",
    "firstPoll": 1798911014377,
    "seen": [
     "2/12"
-   ]
+   ],
+   "why": "Condition 1 failed 6(2) - 7(3)",
+   "decidedAt": 1798912127623,
+   "score": "0-1"
   },
   "h2vUrCbf": {
    "status": "done",
