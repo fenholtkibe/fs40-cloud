@@ -1131,9 +1131,12 @@
    "firstPoll": 1798898409918
   },
   "YNh5lx4S": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798898409918
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798898409918,
+   "why": "Condition 1 failed 10(3) - 3(0)",
+   "decidedAt": 1798899470235,
+   "score": "0-0"
   },
   "KtdeWxrp": {
    "status": "done",
