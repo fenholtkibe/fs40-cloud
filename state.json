@@ -2269,12 +2269,14 @@
    "score": "0-0"
   },
   "SIF94qNj": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "missed",
    "firstPoll": 1798920007502,
    "seen": [
     "2/12"
-   ]
+   ],
+   "why": "missed the half-time window (status 3/36)",
+   "decidedAt": 1798920100550
   },
   "xOiukgVg": {
    "status": "pending",
