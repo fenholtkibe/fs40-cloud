@@ -1057,9 +1057,12 @@
    "firstPoll": 1798896600927
   },
   "hQSu78tT": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798896600927
+   "status": "done",
+   "result": "red",
+   "firstPoll": 1798896600927,
+   "why": "red card",
+   "decidedAt": 1798898095815,
+   "score": "0-0"
   },
   "KCUX8UBG": {
    "status": "done",
