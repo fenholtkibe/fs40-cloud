@@ -913,41 +913,52 @@
    "score": "1-0"
   },
   "nNWUQDZr": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798893909061
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798893909061,
+   "why": "Condition 1 failed 6(1) - 4(1)",
+   "decidedAt": 1798895185691,
+   "score": "0-0"
   },
   "AZjmPuEG": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798894806768
   },
   "jofj8HmJ": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798894806768
   },
   "j3ZS3lwR": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798894806768
   },
   "MoQbbS0l": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798894806768
   },
   "CMHpikG8": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798894806768
   },
   "G0XFmx4F": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798894806768
   },
   "YaMgtfdk": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798894806768
   },
   "2HVNoGYR": {
    "status": "pending",
-   "result": null
+   "result": null,
+   "firstPoll": 1798894806768
   },
   "bHGRe6bJ": {
    "status": "pending",
