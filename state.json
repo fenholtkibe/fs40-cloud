@@ -1056,9 +1056,12 @@
    "firstPoll": 1798896600927
   },
   "KCUX8UBG": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798896600927
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798896600927,
+   "why": "Condition 1 failed 5(1) - 3(1)",
+   "decidedAt": 1798897723529,
+   "score": "0-1"
   },
   "I9k10BYo": {
    "status": "pending",
