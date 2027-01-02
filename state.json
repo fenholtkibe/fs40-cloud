@@ -1957,8 +1957,10 @@
    "firstPoll": 1798903815271
   },
   "K8j54Cgf": {
-   "status": "pending",
-   "result": null
+   "status": "done",
+   "result": "missed",
+   "why": "missed the half-time window",
+   "decidedAt": 1798905613035
   },
   "Ucpet1uK": {
    "status": "pending",
