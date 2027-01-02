@@ -1703,9 +1703,12 @@
    "score": "2-0"
   },
   "rcxfPbYI": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798903815271
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798903815271,
+   "why": "Condition 1 failed 1(1) - 0(0)",
+   "decidedAt": 1798905315316,
+   "score": "0-0"
   },
   "KGhO8Inn": {
    "status": "done",
