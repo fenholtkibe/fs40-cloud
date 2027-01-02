@@ -1610,9 +1610,12 @@
    "score": "0-1"
   },
   "IVjRAlzK": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798889414258
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798889414258,
+   "why": "Condition 1 failed 5(3) - 3(1)",
+   "decidedAt": 1798890621385,
+   "score": "3-0"
   },
   "vmKBalaf": {
    "status": "pending",
