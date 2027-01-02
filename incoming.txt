@@ -1,29 +1,125 @@
-Nam Dinh FC|52|Phú Thọ|22|vietnam/cup|14:00|2027-01-02|Vietnam National Cup
-Police Commissary|40|Life Sihanoukville|18|cambodia/c-league|14:00|2027-01-02|Cambodia Premier League
-Nagaworld FC|67|National Defense|13|cambodia/c-league|14:00|2027-01-02|Cambodia Premier League
-Athletic Club U20|41|América SP U20|28|brazil/copa-sao-paulo-de-futebol-junior|14:45|2027-01-02|Brazil Copa Sao Paulo de Juniores
-Al Oruba (UAE)|63|Al Thaid|14|united-arab-emirates/division-1|15:50|2027-01-02|UAE Division 1
-Al Ain|50|Dubai United|15|united-arab-emirates/uae-league|15:55|2027-01-02|UAE Football League
-Man Utd Zambia|53|Nchanga Rangers|18|zambia/super-league|16:00|2027-01-02|Zambia Premier League
-Al Swehly SC|43|Al Madina Tripoli|23|libya/premier-league|16:30|2027-01-02|Libya Premier League
-Aberystwyth Town|46|Carmarthen Town|26|wales/cymru-south|17:30|2027-01-02|Wales Cymru Championship
-Shabab Riyadh|51|Al Dir'iya|17|saudi-arabia/division-1|17:55|2027-01-02|Saudi Arabia Professional League
-Issa Town|63|Ittihad Al Reef|15|bahrain/division-1|18:00|2027-01-02|Bahrain 2nd Division
-Ittihad (BHR)|43|Budaiya|28|bahrain/division-1|18:00|2027-01-02|Bahrain 2nd Division
-Leatherhead|40|Dulwich Hamlet|29|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
-Dartford|51|Chatham Town|28|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
-Three Bridges|45|Carshalton|34|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
-Burgess Hill|47|Whitehawk FC|19|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
-Aveley FC|64|Stanway Rovers FC|22|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
-Ramsgate|55|AFC Whyteleafe|26|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
-Welling Utd|54|Cray Wanderers|24|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
-St Albans City|63|Cheshunt FC|15|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
-Brentwood Town|41|Maldon Town|33|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
-Enfield Town|45|Wingate & Finchley|28|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
-Eastbourne|42|Lewes FC|22|england/isthmian-league-premier-division|18:00|2027-01-02|England Isthmian League
-Military Union SC|71|Al Afriqi Derna SC|7|libya/premier-league|19:00|2027-01-02|Libya Premier League
-Qadisiya Khubar|54|Al Khaleej Club|17|saudi-arabia/saudi-professional-league|19:30|2027-01-02|Saudi Arabia Professional League
-Bahrain Club|65|Qalali|13|bahrain/division-1|19:30|2027-01-02|Bahrain 2nd Division
-CG Tarragona|51|Rayo Majadahonda|23|spain/primera-rfef-group-2|19:30|2027-01-02|Spain Primera División RFEF
-Gremio U20|42|Araucária U20|31|brazil/copa-sao-paulo-de-futebol-junior|21:00|2027-01-02|Brazil Copa Sao Paulo de Juniores
-Saint George's Colts|55|YMSC|19|bermuda/premier-league|22:00|2027-01-02|Bermuda Premier Division
+Defence Force|42|Caledonia AIA|21|trinidad-and-tobago/tt-premier-league|00:00|2027-01-03|Trinidad and Tobago TT Pro League
+San Juan Jabloteh|51|La Horquetta Rangers|28|trinidad-and-tobago/tt-premier-league|00:00|2027-01-03|Trinidad and Tobago TT Pro League
+Atletico-MG U20|51|Ponte Preta U20|26|brazil/copa-sao-paulo-de-juniores|01:00|2027-01-03|Brazil Copa Sao Paulo de Juniores
+Club Sando|43|Cunupia FC|19|trinidad-and-tobago/tt-premier-league|02:00|2027-01-03|Trinidad and Tobago TT Pro League
+Police FC (T&T)|70|Point Fortin Civic|17|trinidad-and-tobago/tt-premier-league|02:00|2027-01-03|Trinidad and Tobago TT Pro League
+Melbourne Victory|43|Perth Glory|24|australia/a-league|09:00|2027-01-03|Australia A-League
+Yadanarbon FC|65|Chinland FC|20|myanmar/national-league|12:00|2027-01-03|Myanmar National League
+Thitsar Arman|42|Myawady FC|24|myanmar/national-league|12:30|2027-01-03|Myanmar National League
+Roma U19|55|Cagliari U19|14|italy/primavera-1|13:00|2027-01-03|Italy Primavera 1
+Sreenidi Deccan|40|Samaleswari SC|31|india/i-league|13:30|2027-01-03|India I-League
+Cultural Guarnizo|58|CD Barquereño|19|spain/tercera-rfef-group-3|13:45|2027-01-03|Spain Tercera Division Group 3 - Cantabria
+FC Cartagena|55|Huesca|21|spain/primera-rfef-group-2|14:00|2027-01-03|Spain Primera División RFEF
+Ibiza-Eivissa|52|Juventud Torremolinos|30|spain/primera-rfef-group-2|14:00|2027-01-03|Spain Primera División RFEF
+Bollullos|54|Atlético Onubense|16|spain/tercera-rfef-group-10|14:00|2027-01-03|Spain Tercera Division Group 10 - Andalucia Occ./Ceuta
+Betis III|58|Sevilla FC C|13|spain/tercera-rfef-group-10|14:00|2027-01-03|Spain Tercera Division Group 10 - Andalucia Occ./Ceuta
+UD Tomares|49|Cádiz CF B|13|spain/tercera-rfef-group-10|14:00|2027-01-03|Spain Tercera Division Group 10 - Andalucia Occ./Ceuta
+Dos Hermanas CF|57|CD Utrera|15|spain/tercera-rfef-group-10|14:00|2027-01-03|Spain Tercera Division Group 10 - Andalucia Occ./Ceuta
+UD Almeria B|54|Málaga City|17|spain/tercera-rfef-group-9|14:00|2027-01-03|Spain Tercera Division Group 9 - Andalucia Or. y Mellila
+Granada CF B|41|CD Alhaurino|20|spain/tercera-rfef-group-9|14:00|2027-01-03|Spain Tercera Division Group 9 - Andalucia Or. y Mellila
+Atlético Malagueño|43|UD San Pedro (ESP)|21|spain/tercera-rfef-group-9|14:00|2027-01-03|Spain Tercera Division Group 9 - Andalucia Or. y Mellila
+Arenas de Armilla|71|Atlético de Marbella|11|spain/tercera-rfef-group-9|14:00|2027-01-03|Spain Tercera Division Group 9 - Andalucia Or. y Mellila
+PKR Svay Rieng|63|Dangkor Senchey|19|cambodia/c-league|14:00|2027-01-03|Cambodia Premier League
+Visakha FC|58|Boeung Ket FC|20|cambodia/c-league|14:00|2027-01-03|Cambodia Premier League
+Angkor Tiger FC|60|Kirivong Sok Sen Chey|18|cambodia/c-league|14:00|2027-01-03|Cambodia Premier League
+Inter|60|Sassuolo|22|italy/serie-a|14:30|2027-01-03|Italy Serie A
+AC Lumezzane|40|Ospitaletto|35|italy/serie-c-group-a|14:30|2027-01-03|Italy Serie C
+Churriana de la Vega|41|UD Torre del Mar|26|spain/tercera-rfef-group-9|14:30|2027-01-03|Spain Tercera Division Group 9 - Andalucia Or. y Mellila
+José Bonifácio U20|42|Olímpico SE U20|28|brazil/copa-sao-paulo-de-juniores|14:45|2027-01-03|Brazil Copa Sao Paulo de Juniores
+União Mogi U20|43|Barra SC U20|31|brazil/copa-sao-paulo-de-juniores|14:45|2027-01-03|Brazil Copa Sao Paulo de Juniores
+Juventus U20|45|Canaã U20|37|brazil/copa-sao-paulo-de-juniores|14:45|2027-01-03|Brazil Copa Sao Paulo de Juniores
+Celtic|42|Rangers|28|scotland/premiership|15:00|2027-01-03|Scotland Premiership
+Brunei DPMM FC|65|Penang FA|16|malaysia/super-league|15:15|2027-01-03|Malaysia Super League
+Big Bullets (MAL)|44|Ekhaya|20|malawi/super-league|15:30|2027-01-03|Malawi Super League
+Chitipa United|50|Dedza Dynamos|16|malawi/super-league|15:30|2027-01-03|Malawi Super League
+Mitundu Baptist|50|Creck|17|malawi/super-league|15:30|2027-01-03|Malawi Super League
+Al Fujairah Club|66|Al Jazira Al Hamra|16|united-arab-emirates/division-1|15:50|2027-01-03|UAE Division 1
+Sharjah SC|59|Baniyas|18|united-arab-emirates/uae-league|15:55|2027-01-03|UAE Football League
+Ittihad Kalba|40|Khor Fakkan Club|26|united-arab-emirates/uae-league|15:55|2027-01-03|UAE Football League
+Al Arabi (UAE)|51|Palm City 365|27|united-arab-emirates/division-1|15:55|2027-01-03|UAE Division 1
+Dubba Al Husun|47|Al Hamriyah|20|united-arab-emirates/division-1|15:55|2027-01-03|UAE Division 1
+FC Andorra|46|Córdoba|37|spain/laliga2|16:00|2027-01-03|Spain Segunda Division
+Kuala Lumpur|43|Negeri Sembilan|31|malaysia/super-league|16:00|2027-01-03|Malaysia Super League
+JS Omranienne|47|Esperance Zarzis|22|tunisia/ligue-professionnelle-1|16:00|2027-01-03|Tunisia Ligue Professionnelle 1
+CS Hammam-Lif|49|ES Hammam-Sousse|19|tunisia/ligue-professionnelle-1|16:00|2027-01-03|Tunisia Ligue Professionnelle 1
+Hadiya Hosaena|41|Gamo Chencha|24|ethiopia/premier-league|16:00|2027-01-03|Ethiopia Premier League
+Inter U23|40|Catania|18|italy/serie-c-group-c|16:30|2027-01-03|Italy Serie C
+Calcio Lecco|44|Arzignano Valchiampo|34|italy/serie-c-group-a|16:30|2027-01-03|Italy Serie C
+Guidonia Montecelio 1937|48|Gubbio|34|italy/serie-c-group-b|16:30|2027-01-03|Italy Serie C
+AlbinoLeffe|44|Giana Erminio|29|italy/serie-c-group-a|16:30|2027-01-03|Italy Serie C
+Dolomiti Bellunesi|45|Folgore Caratese|32|italy/serie-c-group-a|16:30|2027-01-03|Italy Serie C
+Al Ahli Tripoli|46|Olympic Zawiya|25|libya/premier-league|16:30|2027-01-03|Libya Premier League
+Atalanta|47|Udinese|19|italy/serie-a|17:00|2027-01-03|Italy Serie A
+Calcio Como|63|Lecce|16|italy/serie-a|17:00|2027-01-03|Italy Serie A
+Lyon|47|Le Mans FC|30|france/ligue-1|17:00|2027-01-03|France Ligue 1
+Belenenses|40|Atlético CP|26|portugal/liga-3|17:00|2027-01-03|Portugal Liga 3
+Vasco U20|46|Camaçariense U20|26|brazil/copa-sao-paulo-de-juniores|17:00|2027-01-03|Brazil Copa Sao Paulo de Juniores
+AS Vita Club|52|FC Mk de Kinshasa|23|dr-congo/ligue-1|17:00|2027-01-03|DR Congo Ligue 1
+Leopards de Dolisie|44|KFA|32|congo/ligue-1|17:00|2027-01-03|Republic of the Congo Ligue 1
+Dynamo Douala|44|Victoria Utd Limbé|27|cameroon/elite-one|17:30|2027-01-03|Cameroon Elite One
+Cercle Mbéri Sportif|51|Missile FC|9|gabon/championnat-d1|17:30|2027-01-03|Gabon Championnat National D1
+AS Stade Mandji|42|US Bitam|28|gabon/championnat-d1|17:30|2027-01-03|Gabon Championnat National D1
+Ben Guerir|42|Chabab Khénifra|30|morocco/botola-2|17:30|2027-01-03|Morocco Botola 2
+Pacos de Ferreira|44|São João de Ver|25|portugal/liga-3|18:00|2027-01-03|Portugal Liga 3
+SD Ponferradina|41|Arenas de Guecho|24|spain/primera-rfef-group-1|18:00|2027-01-03|Spain Primera División RFEF
+Real Avilés|51|Polideportivo Cacereno|20|spain/primera-rfef-group-1|18:00|2027-01-03|Spain Primera División RFEF
+Real Zaragoza|44|Algeciras CF|26|spain/primera-rfef-group-2|18:00|2027-01-03|Spain Primera División RFEF
+Antequera CF|61|CD Teruel|17|spain/primera-rfef-group-2|18:00|2027-01-03|Spain Primera División RFEF
+Vimenor|53|Atlético Mineros|24|spain/tercera-rfef-group-3|18:00|2027-01-03|Spain Tercera Division Group 3 - Cantabria
+Asante Kotoko|55|Basake Holy Stars|12|ghana/premier-league|18:00|2027-01-03|Ghana Premier League
+Aduana Stars|45|Debibi United|28|ghana/premier-league|18:00|2027-01-03|Ghana Premier League
+Gamba All Blacks|47|Vision|21|ghana/premier-league|18:00|2027-01-03|Ghana Premier League
+Samartex|48|Heart of Lions|25|ghana/premier-league|18:00|2027-01-03|Ghana Premier League
+Berekum Chelsea|41|Bechem United|27|ghana/premier-league|18:00|2027-01-03|Ghana Premier League
+Ashanti Gold SC|47|Dreams FC|23|ghana/premier-league|18:00|2027-01-03|Ghana Premier League
+Port City FC|40|Young Apostles|32|ghana/premier-league|18:00|2027-01-03|Ghana Premier League
+Canon Yaoundé|41|PWD Bamenda|21|cameroon/elite-one|18:00|2027-01-03|Cameroon Elite One
+AC Semassi|45|Sara Sport|25|togo/championnat-national|18:00|2027-01-03|Togo Championnat National
+Etoile Filante|42|Binah|20|togo/championnat-national|18:00|2027-01-03|Togo Championnat National
+Real Madrid|73|Getafe|12|spain/laliga|18:15|2027-01-03|Spain La Liga
+Moreirense FC|50|Académico Viseu|22|portugal/liga-portugal|18:30|2027-01-03|Portugal Liga Portugal
+Al Ahli Dubai|64|Hatta Club|19|united-arab-emirates/uae-league|18:45|2027-01-03|UAE Football League
+Jazira Abu Dhabi|50|Wahda Abu Dhabi|21|united-arab-emirates/uae-league|18:45|2027-01-03|UAE Football League
+Al Hala|53|Bouri SC|16|bahrain/division-2|19:00|2027-01-03|Bahrain 2nd Division
+Alhassam|40|Tadamun Buri|26|bahrain/division-2|19:00|2027-01-03|Bahrain 2nd Division
+UD Sámano|47|UM Escobedo|24|spain/tercera-rfef-group-3|19:00|2027-01-03|Spain Tercera Division Group 3 - Cantabria
+Marbellí|51|Atlético Mancha|17|spain/tercera-rfef-group-9|19:00|2027-01-03|Spain Tercera Division Group 9 - Andalucia Or. y Mellila
+Maghreb Fès|49|US Touarga|14|morocco/botola-pro|19:00|2027-01-03|Morocco Botola Pro
+Djoliba AC|50|Afrique Football Élite|17|mali/premiere-division|19:00|2027-01-03|Mali Première Division
+Lille|56|Strasbourg|21|france/ligue-1|19:15|2027-01-03|France Ligue 1
+Paris FC|64|Le Havre|17|france/ligue-1|19:15|2027-01-03|France Ligue 1
+Old Edwardians|45|Lamboi|14|sierra-leone/premier-league|19:15|2027-01-03|Sierra Leone Premier League
+FC Kallon|46|Wusum Stars|13|sierra-leone/premier-league|19:15|2027-01-03|Sierra Leone Premier League
+Manchester City|49|Tottenham|20|england/premier-league|19:30|2027-01-03|England Premier League
+Shabab Manama|54|Busaiteen|18|bahrain/division-2|19:30|2027-01-03|Bahrain 2nd Division
+Ravenna|46|Reggiana|26|italy/serie-c-group-b|19:30|2027-01-03|Italy Serie C
+Union Brescia|61|Athletic Carpi|12|italy/serie-c-group-b|19:30|2027-01-03|Italy Serie C
+AC Trento|49|Treviso FBC|28|italy/serie-c-group-a|19:30|2027-01-03|Italy Serie C
+Napoli|42|Parma|22|italy/serie-a|20:00|2027-01-03|Italy Serie A
+Omonia Nicosia|43|Apollon Limassol|23|cyprus/cyprus-league|20:00|2027-01-03|Cyprus First Division
+Motril CF|53|CD Huétor Vega|17|spain/tercera-rfef-group-9|20:00|2027-01-03|Spain Tercera Division Group 9 - Andalucia Or. y Mellila
+Medeama SC|44|Accra Hearts of Oak|18|ghana/premier-league|20:00|2027-01-03|Ghana Premier League
+Extremadura 1924|45|CD Ourense|27|spain/primera-rfef-group-1|20:15|2027-01-03|Spain Primera División RFEF
+Athletic Bilbao|43|Racing Santander|22|spain/laliga|20:30|2027-01-03|Spain La Liga
+CD Castellon|56|Real Oviedo|18|spain/laliga2|20:30|2027-01-03|Spain Segunda Division
+Leça FC|48|CD Trofense|20|portugal/liga-3|21:00|2027-01-03|Portugal Liga 3
+Cuiabá U20|44|Coimbra U20|28|brazil/copa-sao-paulo-de-juniores|21:00|2027-01-03|Brazil Copa Sao Paulo de Juniores
+EC São Bernardo U20|41|Criciuma U20|29|brazil/copa-sao-paulo-de-juniores|21:00|2027-01-03|Brazil Copa Sao Paulo de Juniores
+Avaí U20|41|Noroeste U20|29|brazil/copa-sao-paulo-de-juniores|21:00|2027-01-03|Brazil Copa Sao Paulo de Juniores
+Comercial de Tietê U20|41|Macapá U20|32|brazil/copa-sao-paulo-de-juniores|21:00|2027-01-03|Brazil Copa Sao Paulo de Juniores
+Hapoel Beer Sheva|45|Hapoel Petah Tikva|23|israel/ligat-ha-al|21:15|2027-01-03|Israel Premier League
+PHC Zebras|47|Devonshire Colts|29|bermuda/premier-league|22:00|2027-01-03|Bermuda Premier Division
+Saint George's Colts|55|YMSC|19|bermuda/premier-league|22:00|2027-01-03|Bermuda Premier Division
+Inter Wanica|45|Coronie Boys|35|suriname/super-league|22:00|2027-01-03|Suriname Hoofdklasse
+Votuporanguense U20|41|Paulistano MT U20|28|brazil/copa-sao-paulo-de-juniores|22:00|2027-01-03|Brazil Copa Sao Paulo de Juniores
+Barakaldo CF|40|Mérida AD|34|spain/primera-rfef-group-1|22:30|2027-01-03|Spain Primera División RFEF
+Juventus|43|Bologna|24|italy/serie-a|22:45|2027-01-03|Italy Serie A
+PSG|62|Lens|16|france/ligue-1|22:45|2027-01-03|France Ligue 1
+Botafogo SP U20|43|Coritiba U20|29|brazil/copa-sao-paulo-de-juniores|22:45|2027-01-03|Brazil Copa Sao Paulo de Juniores
+Mount Pleasant|45|Arnett Gardens|19|jamaica/premier-league|23:00|2027-01-03|Jamaica Premier League
+Chapelton|52|Humble Lions|19|jamaica/premier-league|23:00|2027-01-03|Jamaica Premier League
+Icasa CE|42|Maranguape CE|37|brazil/cearense|23:00|2027-01-03|Brazil Campeonato Cearense
+Retrô PE|56|Vitória PE|19|brazil/pernambucano|23:00|2027-01-03|Brazil Campeonato Pernambucano
+Grêmio Prudente U20|44|Rio Branco ES U20|28|brazil/copa-sao-paulo-de-juniores|23:15|2027-01-03|Brazil Copa Sao Paulo de Juniores
+Ituano U20|45|Nautico U20|29|brazil/copa-sao-paulo-de-juniores|23:15|2027-01-03|Brazil Copa Sao Paulo de Juniores
+América RN U20|45|Sertãozinho U20|28|brazil/copa-sao-paulo-de-juniores|23:15|2027-01-03|Brazil Copa Sao Paulo de Juniores
