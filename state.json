@@ -1470,9 +1470,12 @@
    "score": "2-0"
   },
   "4lfLNVqT": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798903815271
+   "status": "done",
+   "result": "c1_fail",
+   "firstPoll": 1798903815271,
+   "why": "Condition 1 failed 7(5) - 4(2)",
+   "decidedAt": 1798905810464,
+   "score": "2-0"
   },
   "WzdDPiFG": {
    "status": "done",
