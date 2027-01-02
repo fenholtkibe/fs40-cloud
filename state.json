@@ -2142,9 +2142,11 @@
    "decidedAt": 1798903086283
   },
   "Sd6iDsPr": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798898409918
+   "status": "done",
+   "result": "missed",
+   "firstPoll": 1798898409918,
+   "why": "missed the half-time window",
+   "decidedAt": 1798905662047
   },
   "4pUpiVPr": {
    "status": "done",
