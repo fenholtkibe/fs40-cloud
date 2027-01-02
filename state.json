@@ -1290,12 +1290,14 @@
    "decidedAt": 1798912803090
   },
   "48Q0wXs4": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "missed",
    "firstPoll": 1798902001811,
    "seen": [
     "1/1"
-   ]
+   ],
+   "why": "missed the half-time window (status 3/3)",
+   "decidedAt": 1798914486577
   },
   "8xLXiWdc": {
    "status": "done",
