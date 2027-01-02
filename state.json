@@ -2084,12 +2084,15 @@
    ]
   },
   "IkBtC2Ak": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "c1_fail",
    "firstPoll": 1798909207766,
    "seen": [
     "2/12"
-   ]
+   ],
+   "why": "Condition 1 failed 4(1) - 6(0)",
+   "decidedAt": 1798910148456,
+   "score": "0-0"
   },
   "SdQl44nS": {
    "status": "pending",
