@@ -2026,12 +2026,15 @@
    "score": "1-0"
   },
   "8MWNPcgd": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "red",
    "firstPoll": 1798907413400,
    "seen": [
     "2/12"
-   ]
+   ],
+   "why": "red card",
+   "decidedAt": 1798908748736,
+   "score": "1-1"
   },
   "ldpZ3F5b": {
    "status": "done",
