@@ -2036,12 +2036,15 @@
    ]
   },
   "tWtR5yyn": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "nostats",
    "firstPoll": 1798907413400,
    "seen": [
     "2/12"
-   ]
+   ],
+   "why": "HT stats not readable",
+   "decidedAt": 1798908420004,
+   "score": "0-0"
   },
   "40QMXxlT": {
    "status": "pending",
