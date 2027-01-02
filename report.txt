@@ -1,29 +1,11 @@
-LOAD REPORT 2027-01-02T17:44:05.191Z
-Added: 18
+LOAD REPORT 2027-01-02T17:48:39.406Z
+Added: 2
 
-Loaded (18):
-01:00 Atletico-MG U20 v Ponte Preta U20
-14:45 Jose Bonifacio EC U20 v Olimpico EC U20
-14:45 Uniao Mogi U20 v Barra FC U20
-14:45 CA Juventus U20 v Canaa U20
-17:00 Vasco U20 v Camacariense U20
-21:00 Cuiaba U20 v Coimbra U20
-21:00 Criciuma U20 v EC Sao Bernardo U20
-21:00 Avai U20 v Noroeste U20
-21:00 Comercial FC - Tiete U20 v Macapa U20
-22:00 Votuporanguense U20 v Paulistano FC U20
-22:45 Coritiba U20 v Botafogo SP U20
-23:15 Gremio Prudente U20 v Rio Branco ES U20
-23:15 Nautico U20 v Ituano U20
-23:15 America RN U20 v Sertaozinho U20
-17:00 Leopard v KFA
-19:30 Carpi v Brescia
-22:00 Coronie Boys v Inter Wanica
-17:30 Chabab Atlas Khenifra v Chabab Benguerir
-Not found (3):
-Al Hala v Bouri SC (Bahrain 2nd Division)
-Alhassam v Tadamun Buri (Bahrain 2nd Division)
-Shabab Manama v Busaiteen (Bahrain 2nd Division)
+Loaded (2):
+00:00 QPCC v Morvant Caledonia Utd
+19:15 Old Edwardians v Bullom Stars
+Not found (0):
+-
 Mismatched pairing (not loaded) (0):
 -
 Outside 40-85% (0):
