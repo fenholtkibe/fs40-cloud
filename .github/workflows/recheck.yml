@@ -1,0 +1,22 @@
+name: FS40 re-check missed matches
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['recheck-trigger.txt']
+permissions:
+  contents: write
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node recheck.js
+      - run: |
+          git config user.name fs40-bot && git config user.email fs40-bot@users.noreply.github.com
+          git add recheck.txt && git commit -q -m "re-check result" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break; sleep 3; done
