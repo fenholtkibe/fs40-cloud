@@ -962,9 +962,12 @@
    "score": "0-1"
   },
   "2HVNoGYR": {
-   "status": "pending",
-   "result": null,
-   "firstPoll": 1798894806768
+   "status": "done",
+   "result": "nostats",
+   "firstPoll": 1798894806768,
+   "why": "HT stats not readable",
+   "decidedAt": 1798895879782,
+   "score": "2-0"
   },
   "bHGRe6bJ": {
    "status": "pending",
