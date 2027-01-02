@@ -2127,12 +2127,15 @@
    "score": "0-0"
   },
   "UiXJ1k4T": {
-   "status": "pending",
-   "result": null,
+   "status": "done",
+   "result": "nostats",
    "firstPoll": 1798911014377,
    "seen": [
     "2/12"
-   ]
+   ],
+   "why": "HT stats not readable",
+   "decidedAt": 1798912100598,
+   "score": "0-0"
   },
   "QkTmCcAc": {
    "status": "pending",
